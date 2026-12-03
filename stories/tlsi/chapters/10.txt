@@ -1,249 +1,379 @@
-Day twenty-three, and the ship smells different.
+Day twenty, and Jinzhou wants me in the left seat.
 
-Not bad. Just different. It smells like two people who've been working on the same problem long enough that the problem smells like them now. Lab chemicals. Recycled air. Whatever the food processor does when it heats things. I stopped noticing it around day fifteen. I only notice now because I walked in from the hallway and caught it fresh.
+"That's your seat," I say.
 
-I put my tray down next to the microscope. Lab A, same as always.
+"Today it is yours."
 
-The batch two sample is logged, filed, and backed up. It's already the most documented microbe in the history of a species that has been documenting microbes for a few hundred years. And I'm about to document it some more.
+"I don't fly."
 
-Why? Because tomorrow we drop below the Stephfren line, and there's nothing to do until then except get ready. And getting ready means knowing everything I can possibly know before we go down there and find out what I missed.
+"Yes," he says. "That is the problem."
 
-Jinzhou's in Lab C. I can hear him. Not talking, which is normal. Just the small clicks of tools being set down by somebody who treats equipment like it has feelings. He's been in there since before I woke up. Did he sleep? I'd ask, but the answer would be "yes," in a tone that ends the conversation.
+He's standing in the cockpit hatch with a tablet in one paw and the patience of a man who has already had this argument in his head and won it. I'm standing in the hallway holding a coffee I made thirty seconds ago and haven't tasted yet. It's the first one of the day. I want to point out that this is an ambush.
 
-I sit down and get to work.
+"Okay," I say. "Walk me through why."
+
+Here's his why. I'll give it to you the way he gave it to me, which is in the order that leaves the least room for argument.
+
+In four days, we drop below the Stephfren line. ARACCSIM flies the approach. ARACCSIM flies the dive. That's the plan. ARACCSIM is very good at flying.
+
+But ARACCSIM has a hitch. We've both heard it. A little skip in the voice, like somebody bumped the record. It happens when the ship is thinking about something it doesn't like. Down in that atmosphere there is going to be a lot the ship doesn't like.
+
+And if the hitch turns into a hiccup, and the hiccup turns into a pause, then for however long that pause lasts, somebody has to hold the ship.
+
+Backward.
+
+At a very precise angle.
+
+In an atmosphere that wants to flip us over and eat us.
+
+"And you'll be the somebody," I say.
+
+"I will be watching the cable," Jinzhou says. "If the cable goes wrong, I go to the winch. In Lab C. I am the only one who knows the cable. Then I am not in the seat."
+
+Okay. That's fair. That's annoyingly fair. He wired the winch. I didn't. I know which end of a cable is the end. Barely.
+
+"So if the ship gets confused and the cable gets confused at the same time..."
+
+"Then one of us is in the cockpit and one of us is in Lab C," Jinzhou says. "I cannot be in two rooms. You cannot do the cable."
+
+"I could learn the cable."
+
+"In four days?"
+
+"No."
+
+"In four days you can learn to hold the ship for ninety seconds," he says. "Ninety seconds is enough. ARACCSIM will come back."
+
+"How do you know?"
+
+"I do not." He steps aside from the hatch. "Left seat."
+
+I drink my coffee. All of it. In one go. I want that on record as the bravest thing I do all day.
+
+Then I go sit in the left seat.
 
 ---
 
-Here's something I found on day nineteen that Bejors' paper didn't have.
+The left seat is different from the right seat.
 
-I was running a population count on the batch two slide. Fourth time. (I like to be sure. You've met me.) And I was checking it against the Phengoclept count from the same slide.
+You'd think they'd be the same. They're the same chair. Same straps, same padding, same little cup holder that's slightly too small for every cup on this ship. But the left seat has the stick in front of it, and the stick changes the chair.
 
-And, huh. The two numbers moved together.
+It's a small stick. I expected bigger. Something you'd wrestle. It's more like a fat joystick with a ridged grip, sitting in a cradle at the end of the armrest, so your paw falls onto it without trying. There's a second little control under my left paw. A knob, with a collar around it.
 
-Wherever there was a little clump of Phengoclept, there was a little crowd of Asicell nearby. Not perfectly. Not every time. But way too often to be chance.
+"Attitude," Jinzhou says, tapping the stick. "Which way we point." He taps the knob. "Translation. Which way we move, without turning. The ring is thrust."
 
-Coincidence? I ran it three more times. Nope. Not a coincidence.
+"So the stick is where I'm looking and the knob is where I'm going."
 
-So here's the question. How does a predator find its lunch in a cloud the size of a continent?
+He considers this. "Yes."
 
-It follows it! Nifty!
+"And those aren't the same thing."
 
-The Asicell tracks the Phengoclept. Probably by the same light. Twenty-two point seven zero six microns. The Phengoclept uses that light to get around. The Asicell uses it to find the Phengoclept. One organism's headlights are another organism's dinner bell.
+"Not in space. Not in the dive." He brings up a picture on the main screen. It's the ship. Very flat. A long rectangle, with an arrow pointing one way and a second arrow pointing the other way. "In the dive, we point this way." The engine end. Down into the clouds. "And we move this way." Forward. Along the orbit. "Backward."
 
-Bejors would have hated "dinner bell." She'd have used it in a talk anyway.
+"We fly backward."
 
-Her paper described how the Asicell eats, what it absorbs, how it digests. It didn't describe this, because she only had math. I have an actual sample. That's not a knock on her. It's just what you get when somebody finally hands you the real thing.
+"The motors brake. The motors are at the back. So the back goes first."
 
-I write it down. Twice. In two different places. The server room has made me paranoid about losing things, and I'd rather be the guy who wrote it down twice than the guy who lost it once.
+Okay. Why would that work?
 
-PRIMARY FRAMEWORK: B. BEJORS. TRACKING BEHAVIOR ADDENDUM: E. VASEK.
+Because a car brakes by pushing against the road, but a ship doesn't have a road. The only way to slow down is to push against your own direction. So you point your engines where you're going and push. You fly into the dive tail first, braking the whole way, so you sink into the air instead of slamming into it.
 
-I look at that for a second. It's the first time in three weeks I've put my own name on something without moving it to the bottom. It feels right. It also feels a little like stealing. Which is silly. I'm going with right.
+Which means everything I know about steering is upside down. Push the stick, the nose goes the other way. Except the nose isn't going anywhere. The tail is. The nose is just along for the ride, like a passenger with opinions.
 
-I push my glasses up and keep going.
+"How precise is precise?" I ask.
+
+He brings up a number. Plus or minus two degrees on pitch.
+
+"Two degrees."
+
+"Two degrees."
+
+Two degrees is nothing. Two degrees is the angle between where you meant to put your coffee down and where your coffee actually went.
+
+"What happens at three?"
+
+He looks at the number. He looks at me.
+
+"ARACCSIM," he says. "Simulation."
 
 ---
 
-The EVA suits live in the airlock at the cockpit end, hanging on a rack. They look like they're waiting for something. They are. They've been waiting for about seven years.
+ARACCSIM loads it in about four seconds. The main screen changes. It's the planet. Big and brown and blue and very much in the way. A little green box sits in the middle of the screen, and inside the green box there's a little white cross, and the whole idea, as far as I can tell, is to keep the cross in the box.
 
-I pull the first one down around midmorning.
+"Simulation loaded," ARACCSIM says. "Manual attitude control. Atmospheric interface, depth one. Begin when ready."
 
-Oof. It's heavy. Why is it this heavy?
+"Okay," I say. "Okay. Okay okay okay."
 
-Two options. One, I lost more muscle than I thought in six years of stasis. Two, this is a different class of suit than the ones I trained in. Very briefly. In a crash course crammed into the three days before launch. (I remember those three days in pieces. Most of the pieces are me sweating.)
+The cross wobbles.
 
-Probably both. I'm going to blame the suit.
+I nudge the stick. The cross wobbles worse.
 
-The checklist is printed inside the cabinet door. Laminated! Somebody sat at a desk and thought, "What if one of them has to check a suit by himself, six light-years from anybody who knows how?" And they laminated it.
+"Less," Jinzhou says, from the right seat.
 
-Whoever you are, laminator, I love you. In a bureaucratic way.
+I nudge it less. The cross drifts toward the edge of the box. I nudge it back. Too far. It drifts toward the other edge.
 
-I go down the list. Seal integrity. Oxygen, main and backup. Heaters, because the temperature outside the hull is a number I looked up once and then decided never to think about again. Thruster pack, which I'm not planning to use and would like to keep not using. Comms. Tether points. Helmet lock. Gloves.
+"Less."
 
-Suit one passes everything. I log it, hang it back up, grab suit two.
+"I'm barely touching it!"
 
-Suit two has a scuff on the left forearm. A little one. It's not in any of the pre-launch inspection records. So it happened in transport or assembly, and nobody wrote it down.
+"Less than barely."
 
-Is it a problem? I look closer. It's paint, not material. Cosmetic. Not structural. Okay. I'll write it down myself.
+There's a gust. A simulated one, I know it's simulated, I know there's no wind, but my whole body leans anyway, like you lean in a car to help it around a corner. The cross jumps a full degree.
 
-"ARACCSIM."
+"Bad," Jinzhou says. Flat. Like a weather report. "Angle wrong."
 
-"Dr. Vasek."
+"I know it's wrong!"
 
-"Suit two has a scuff, left forearm, cosmetic. Not in the records. I'm logging it. Can you confirm it passed the structural checks?"
+"Too far. Too far. Less. Less. Less."
 
-"Confirmed. Structural integrity of suit two is within all operational parameters."
+The cross leaves the box.
+
+A loud alarm starts blaring. Like, really loud. Way louder than it needed to be for a simulation.
+
+"Bad," Jinzhou says, in exactly the same voice. "Ethyn dead. Jinzhou dead."
+
+"Okay..."
+
+"All Wask-ki," he goes on, still completely flat, "dies."
+
+"Okay, I get it..."
+
+"We die. We die. We die."
+
+I take my paw off the stick and put both paws on my face.
+
+"SIMULATION TERMINATED," ARACCSIM says, with what I am going to swear in front of anyone was a little bit of relish. "VESSEL LOST."
+
+"Thank you, bub. I gathered."
+
+I sit there with my paws on my face for a second. Then I take them off and look at Jinzhou.
+
+"Did you have to say it three times?"
+
+"Yes."
+
+"Why?"
+
+"Once was not enough."
+
+Oh. Right. *Pelan-pelan.* *Hati-hati.* You say it twice when once isn't enough. You say it three times when you've just watched your copilot fly an entire spaceship into a planet in eleven seconds.
+
+"Okay," I say. "Fair. Again."
+
+---
+
+I die forty-one times on day twenty.
+
+I counted. Of course I counted. I counted out loud, which Jinzhou did not appreciate after about the twentieth time, so from twenty-one on I counted in my head and just held up fingers.
+
+Here's what I learned, in order.
+
+Death one through nine: I'm pushing too hard. Every time the cross moves, I chase it. Chasing it overshoots. Overshooting means I have to chase it back. By the time I've chased it back, it's moved again. I'm not flying the ship. The ship is flying me, and the ship is drunk.
+
+Death ten through twenty: I try not chasing it. I let it drift and only fix it when it gets close to the edge. That's worse. By the time it's close to the edge, it's moving fast. Fixing something fast takes a big push. Big pushes overshoot. See: deaths one through nine.
+
+Death twenty-one: I realize I've been watching the cross.
+
+Huh.
+
+The cross is where the ship is pointed right now. That's not the important part. The important part is where it's going. If it's drifting right, it's going to be further right in a second, no matter what I do right now, because the ship is heavy and heavy things keep doing whatever they were already doing. (Inertia. I knew that. I knew that in the way you know your own phone number. I didn't know it in my paw.)
+
+So I stop watching the cross. I start watching the little trail it leaves. Which way is it leaning? How fast? And I push against the lean, gently, before it gets anywhere.
+
+Death twenty-one is still a death. But it takes thirty-eight seconds instead of eleven.
+
+"Better," Jinzhou says.
+
+"Better!"
+
+"Still dead."
+
+"Better dead!"
+
+Deaths twenty-two through forty-one, I'm getting better at being dead. Forty seconds. Fifty. A minute and four seconds on death thirty-six, and I'm so excited I let go of the stick to point at the timer, and the cross leaves the box while I'm pointing.
+
+"We die," Jinzhou says. Only once, this time.
+
+"I noticed it was only once."
+
+"You were close. Close gets one."
+
+That might be the nicest thing he's said to me all week.
+
+---
+
+Before dinner, I find Jinzhou in Lab B, standing very straight in front of the little log camera on the wall.
+
+I started doing the logs in week two. Every couple of days, a few minutes, for whoever at Port Jiji eventually watches them. They all go into the SRV's memory. The SRV goes home whether or not we do. So somebody, someday, will sit down and watch a tired fox explain what a dying star looks like from up close, and I'd like that tired fox to at least have combed his fur.
+
+Jinzhou has never done one. He said he did not have anything to report that I had not already reported.
+
+Apparently today he does.
+
+"Mission log," he says to the camera, in his most official voice, which is the same as his normal voice but with his ears straighter. "Day twenty. Jinzhou T. Kenzo, software engineer. Ethyn pilot training is in progress." He pauses. "Very little progress."
+
+"Hey."
+
+"Forty-one deaths," he continues.
+
+"You don't have to tell them the number."
+
+"They will want the number." He looks back at the camera. "Best time, one minute and four seconds. He let go of the stick to point at the timer." A pause. "We think he will improve."
+
+Then he stops. He waits. He looks at the camera, very politely, with his head a little tilted, the way you wait after you've asked somebody a question.
+
+Nothing happens. Obviously.
+
+"Hello?" he says to it.
+
+Oh. Oh no. Oh, that's very sweet.
+
+Okay, why would he wait? He knows how a camera works. He wrote half the software on this ship.
+
+But think about it from where he's standing. For three weeks, every single thing he's said out loud on this ship has gotten an answer. Me. ARACCSIM. The arms, beeping. Even the coffee machine makes a noise when you talk near it. The camera is the first thing on the Vanguard that doesn't talk back. So he waited for it the way you'd wait for anybody.
+
+"They can't hear you, bub," I say. "It's not live. It goes in the SRV. They watch it later. Years later, probably."
+
+He considers the camera. "Then why do we talk to them?"
+
+I have to think about that one. I've done eleven of these. I never asked.
+
+"So they know what we were like," I say. "In case we can't tell them ourselves."
+
+Jinzhou looks at the camera a moment longer. Then he says, to it, very seriously, "Ethyn combs his fur before every log."
+
+"Okay, end log, END LOG..."
+
+"End log," Jinzhou agrees, and turns it off.
+
+---
+
+That night I can't sleep.
+
+I lie in my cubby with my eyes open and I fly the ship. On the ceiling. In my head. Push against the lean. Before it gets anywhere. Gentle. Less. Less than barely. Every time I close my eyes I see a white cross in a green box and I feel my paw twitch.
+
+At some point I get up and go to the green room.
+
+That's what I call it. The door says CREW WELLNESS, in letters somebody at Argon clearly fought for in a budget meeting. It's a little room behind the galley, barely big enough for a bench, with a screen that wraps around three walls. I found it in my first week, and I've been back more times than I'm going to admit.
+
+The screen plays old footage of Wask-ki. From before. It loops every four hours and twelve minutes. (I timed it. Twice. The second time on purpose.) A forest after rain, every leaf dripping. Sun on a field of grass so green it looks fake. A river with light in it. The kind of pictures you put in a room so the crew doesn't lose their minds, from back when somebody could still go outside and film them. Nobody my age has seen Wask-ki that green. I was a kid the last time the grass came up right. I don't remember what it smelled like. The room doesn't do smells. I've checked.
+
+Also, the green is wrong. Real grass reflects green because chlorophyll eats the red and the blue and throws the middle back at you. This screen can't make that exact middle. It's a little too blue, like the grass is wearing a filter. I noticed in the first five minutes, and I've never been able to un-notice it, and I come back anyway. Wrong green is still green.
+
+Jinzhou's on the bench. The forest is up. He's sitting very still with his tablet on his knee, not looking at it, looking at the trees.
+
+"Can't sleep?" I ask.
+
+"I do not need much."
+
+That's not an answer. I'm learning his non-answers. That one means no.
+
+I sit down next to him. I'm holding a cup of water I don't remember getting, and I don't drink it.
+
+"Can I tell you something embarrassing?"
+
+"Yes."
+
+"I'm not brave," I say. "I want that clear before we go down there. I didn't volunteer for this. I was drafted. If there were anywhere to run, I'd have run a long time ago. I'd be running right now, in my socks, down the hallway, screaming. The only reason I'm not is that the hallway is about forty meters long and it ends at a wall."
+
+He looks at me. He doesn't say anything. I keep going, because I've started and stopping now would be weirder.
+
+"Some people have it. The brave thing. I met one. The pilot. On the team. He said he wasn't brave, he was just bad at standing around. But that's what brave people say. That's what makes them brave. They don't think it counts. And I'm sitting here thinking, I'm going to be in that seat, and if ARACCSIM hiccups, everything is going to depend on a guy who was fired by a simulation forty-one times in one afternoon. And that guy doesn't have the gene. Whatever it is. The thing."
+
+Jinzhou thinks about it. He always thinks about it.
+
+"There is no gene," he says.
+
+"You don't know that."
+
+"I am an engineer. There is no gene."
+
+"Then what is it?"
+
+He turns his water cup a little in his paws. A quarter turn. Like he's checking a valve. On the screen, the rain stops and the forest starts to steam in the sun.
+
+"If the cable goes wrong," he says, "I will go to Lab C. I will be very afraid. I am a little afraid now, thinking about it. But I will go, and I will stay there until it is fixed."
+
+"Why?"
+
+"Because you will be in the cockpit." He says it like it's obvious. Like it's two plus two. "You will need the cable to be fine. So I will stay with the cable."
+
+Oh.
+
+"And you will stay in the seat," he says, "because I will be in Lab C. And I will need the ship to be held."
+
+"That's not bravery. That's just..."
+
+"Yes," Jinzhou says. "It is just. Nobody is brave alone. You do not need a gene. You need somebody in the other room."
+
+I don't say anything for a while. The water's warm by the time I remember it's in my paw.
+
+"That's a very good speech," I finally say. "Did you practice that?"
+
+"No."
+
+"You practiced that."
+
+"A little," he admits.
+
+---
+
+Day twenty-one, I die nineteen times.
+
+Day twenty-two, I die six.
+
+On day twenty-two, on the seventh run, ARACCSIM throws everything it has at me. Gusts. A turbulence layer. A simulated motor misfire on the aft port side that kicks the tail sideways like a shopping cart with a bad wheel. Somewhere in the middle of it, ARACCSIM even fakes its own hitch, and the screen freezes for two full seconds while I hold the stick and push against a lean I can't see anymore, by feel, because that's what the lean felt like the last four hundred times.
+
+The screen comes back.
+
+The cross is in the box.
+
+It's not in the middle of the box. It's sort of leaning on the left wall of the box, like somebody tired at a party. But it's in. And it stays in. Ninety seconds. Then a hundred. Then ARACCSIM says, "Automatic control restored," and the cross snaps to the middle on its own, and I take my paw off the stick and it's shaking. My whole arm is shaking. I didn't notice it was shaking.
+
+"Simulation complete," ARACCSIM says. "Vessel intact."
+
+I look at Jinzhou.
+
+He's looking at the screen. Not at me. His ears are up. Very slightly. A quarter of an inch, maybe. Maybe less.
+
+"Good," he says. Then, because once isn't enough: "Good. Good."
+
+Cool beans.
+
+No. Not cool beans. Cooler than beans. There isn't a word for how much cooler than beans that is.
+
+"We live," I say.
+
+"We live," Jinzhou agrees.
+
+"Say it three times."
+
+"No."
+
+"Come on."
+
+"We live," he says, a little grudgingly. "We live." A pause. He looks at me sideways. "We live."
 
 "Thank you."
 
-A pause. The longer kind. I've figured out that one means it's going to fetch a recording instead of just saying the next line.
+"ARACCSIM," he says, looking back at the screen, all business again. "Log it."
 
-"You are welcome," it says.
+"Logged. Dr. Ethyn Vasek, secondary pilot, provisional manual qualification. Atmospheric attitude hold."
 
-I've started saying thank you just to hear which recording it picks. Today's is warm. Yesterday's sounded like a bank.
+Secondary pilot. Provisional.
 
----
+I've had a lot of titles. Doctor. Study guide guy. Secondary scientist. Logistics co-lead. Nobody ever made me any of them on purpose before. This one I earned in a chair, in two and a half days, dying sixty-six times.
 
-Jinzhou finds me on suit three.
-
-He doesn't say anything at first. He leans against the rack and watches me work for a minute. There's grease on his left paw that he hasn't wiped off. For Jinzhou, that means he got into something complicated and decided checking on me was more important than cleaning up.
-
-"Probe?" I ask, without looking up.
-
-"Cable first," he says. "Three hundred meters. I checked every coupling."
-
-"Every one?"
-
-"Every one. By paw." He says it like a fact, not a brag. "The cable is fine."
-
-"And the probe?"
-
-"Sample chambers sealed. Pressure sensors reading correctly. Insulation intact." He pauses. "The winch is the part I am not completely happy with."
-
-I look up.
-
-"Not unhappy," he says, before I can ask. "It works. I tested it under load. But it sat in storage eight years, and the motor draws a few percent more power than spec."
-
-"Meaning?"
-
-"Meaning it works. Meaning under normal conditions it is fine. Meaning if something goes wrong and we need to reel the probe in fast and hard, it will do it, but it will run hot."
-
-Huh. Okay. Why does a few percent matter?
-
-More power in means more heat. Fine. On a planet, a hot motor just sits there and cools off, because air carries the heat away. But the winch is in the payload bay. There's no air moving in there. Out here, heat only leaves by glowing it off, which is slow. So every hard pull adds heat, and the heat stays. It stacks up.
-
-"Not a problem unless it becomes a problem," Jinzhou says.
-
-"So we don't let it become a problem."
-
-"Correct."
-
-I go back to my checklist. He stays leaning on the rack.
-
-"How is the science," he says.
-
-"Good! Really good, actually. The Asicell tracks the Phengoclept. By the light, I think. It uses the same signal to find its food that the Phengoclept uses to get around."
-
-He's quiet for a second.
-
-"That is elegant," he says.
-
-From anybody else, that's a compliment. From Jinzhou, that's falling out of his chair. I'm writing down that I was there for it.
-
-"It is," I say. "It also means the collection window really matters. The probe has to sit down there long enough for the Asicell to find it in real numbers. Not just a couple."
-
-"How long."
-
-"Longer than the protocol's minimum. Shorter than however long it takes the atmosphere to start doing interesting things to the ship." I hang up suit three and grab suit four. "ARACCSIM's been running approach simulations. Ask it for the new dwell time when you go back up."
-
-He nods and pushes off the rack. Then he stops.
-
-"Ethyn."
-
-"Yeah."
-
-He looks at me a second longer than he usually looks at things.
-
-"Sleep tonight," he says. "Real sleep. In the bed."
-
-"I'll try."
-
-"Do not try. Do it."
-
-He goes back to Lab C. I go back to my list.
+I'm keeping it.
 
 ---
 
-Suit four is Bejors'.
+That night I sleep fine. Like a rock. Like a guy who flew a spaceship into a planet sixty-six times and then didn't.
 
-I know before I check the name inside the collar. I can't say how. The cut of it, maybe. It's sized for a Canid Vulpes, a little different through the shoulders than my Amber Vulpes fit. I check the collar anyway.
+Five days to check the suits, the cable, the probe, and my nerve.
 
-BEJORS, B. / LEAD SCIENTIST.
+The suits are tomorrow. The nerve one, I'm going to count as a pass.
 
-I run the whole checklist on it. Every line. Seals through gloves, off the laminated card. She'd have wanted it done all the way, and she'd have complained the whole time. So I do it all the way, and I complain the whole time, quietly, to the suit.
-
-It passes.
-
-I log it. I hang it back exactly where it was. Then I just stand there for a moment with my paw on its shoulder. There's nothing left to check. It just takes me a second to decide to stop.
-
-She packed this herself. Before the launch, before whatever part of my life I still can't find, she had a list of her own. Things to bring. And she packed a suit she knew she'd be wearing six point four light-years from home, to go look for something she'd already figured out on paper.
-
-What was she thinking about, packing it?
-
-I take my paw off the shoulder and go check suit five.
-
----
-
-By the time I get back to Lab A, the afternoon has gone somewhere without asking me. The lights are drifting toward amber, the hour before ARACCSIM dims everything for night.
-
-I pull up the approach simulation. It's thorough. I expected that. It's also quietly terrifying in a few places. I expected that too. I just hoped it would be less true once I saw the real numbers.
-
-Okay. Let's go through it like a person.
-
-The Stephfren line is the lowest a ship like ours is supposed to orbit Asimov-09D. Below it, the air starts to drag on the hull. Not deadly right away. It's just there. And it grows. To fight it, we have to keep thrusting, which means spending fuel to stay somewhere we're not supposed to be.
-
-Fine. Expensive, but fine. Next problem: what stops us from cooking?
-
-The Phengomotors.
-
-I read this part three times, because it sounds like a joke. Below the line, ARACCSIM runs the motors slow. So slow they don't push us forward at all. They just brake. Each cell leaves the plate, flies a few meters ahead of the hull, dumps everything it's carrying, and burns. A wall of tiny, controlled bangs just in front of us, soaking up the heat so the hull doesn't have to.
-
-So the heat shield is made of the thing we came here to study. Dying on schedule. Again.
-
-And the simulation says a cell misfires about once every ninety minutes. Not zero. A cell that misfires doesn't burn where it should. It goes past us. And anybody who watched Kalen's steel cube turn into a puddle knows what a cell does when it finally lets go.
-
-Okay. Next problem. The cable.
-
-ARACCSIM modeled the cable four different ways. In three of them, the drag on the cable is fine. We can afford it. In the fourth, we can't, and the ship starts losing altitude faster than the word "manageable" can keep up with.
-
-ARACCSIM named that one CONFIG 4. I'd have called it something with a lot more capital letters.
-
-So what causes config four? I go through it piece by piece. Cable too long. Dropping too fast. A gust at the wrong time. I write a note next to each one. Avoid this. Make up for that. Watch the other thing and call it early.
-
-Then I close the simulation and go get dinner. Looking at it a third time won't change the numbers. I checked. That was the third time.
-
----
-
-The food's better than week one. Not good. Better. Whatever the processor does to the later meals, they're less aggressively beige. I eat at the Lab A bench, because I always eat at the Lab A bench, and eating anywhere else now would feel weird. That's either comfort or a habit specific enough to worry a psychologist. I've decided not to find out which.
-
-Jinzhou eats in the cockpit. I can hear his tray click down on the armrest from the hallway. He does that sometimes. He watches the readouts while he eats, the way some people read. He doesn't really sit still without something to look at.
-
-I think about the Asicell following the light. The winch running hot. Config four, and the gap between calling it early and calling it too late.
-
-I think about Bejors, packing her suit.
-
-At some point I notice I've finished eating. So the food was probably fine. My brain just had other plans.
-
----
-
-I work until ARACCSIM dims the lights to seventy percent. That's its way of saying "you should stop" without actually saying it. Then I work forty more minutes, because the density model is almost done and I want to close it properly, not halfway through a thought.
-
-When I finally close it, I don't go to the dorms.
-
-I go to the cockpit.
-
-Not to work. I told myself I'm not going to work, and for once I mean it. I sit in the left seat. It's been mine since day one.
-
-Asimov-09D is on the main screen. It's always on the main screen. Brown and blue and huge. The blue shows up better now than when we first got here, because I've had three weeks to learn which filter shows what, and this one is the best for the methane bands.
-
-Tomorrow we go below the Stephfren line. Tomorrow the probe goes down on the cable. Jinzhou flies the approach from here. I run the probe from the payload bay. ARACCSIM runs everything else, like always. And we find out whether all these numbers add up to something we live through.
-
-I look at the planet for a long time.
-
-It doesn't look back. It's a planet. It just turns, slow and patient and enormous, the way it's been turning since long before anybody here had a word for anything.
-
-The Asicell are down there. A hundred to two hundred meters under the cloud tops, in the ammonia and the methane and the dark. Eating Phengoclept. Keeping a whole star alive, and not knowing a thing about it.
-
-Bejors described them. She built the whole thing out of math and a good gut and a paper she finished four years before any of this happened to us. She was right about all of it.
-
-She asked me to check a number once, and I said I'd look at it after. I don't remember if I ever did.
-
-Tomorrow I go find it.
-
-I sit with the planet a little longer. Then I turn off the screen and go to bed.
-
-Real bed. In the dorms. With a pillow. Like a person who is definitely not about to lower a trash bag into a gas giant.
-
-Jinzhou wins this one. I'm not telling him.
+Provisionally.
 
 *END OF CHAPTER TEN*
