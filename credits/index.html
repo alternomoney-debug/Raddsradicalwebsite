@@ -16,6 +16,7 @@ a{color:var(--ink)}:focus-visible{outline:2px solid var(--acc);outline-offset:3p
 h1{margin:5vh 0 0;font-size:clamp(52px,10vw,170px);font-weight:800;line-height:.88;letter-spacing:-.05em}
 .sub{margin:18px 0 48px;font-size:clamp(19px,2vw,28px);color:var(--mute)}
 .rows{border-top:1px solid var(--line);max-width:1100px}
+h1+.rows{margin-top:48px}
 .row{display:grid;grid-template-columns:minmax(180px,.45fr) 1fr;gap:6px 28px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .row b{font-size:clamp(28px,3.4vw,48px);font-weight:800;letter-spacing:-.03em;line-height:1}.row span{font-size:clamp(19px,1.9vw,26px)}.row small{display:block;margin-top:4px;font-size:clamp(16px,1.4vw,19px);color:var(--mute)}
 .thanks{margin:48px 0 0;color:var(--mute);max-width:60ch}
@@ -23,19 +24,19 @@ h1{margin:5vh 0 0;font-size:clamp(52px,10vw,170px);font-weight:800;line-height:.
 footer{padding:60px 0;color:var(--mute);font-size:14px}footer a{color:inherit}footer>span{margin-left:16px}
 </style></head>
 <body><script src="../header.js"></script><div class="wrap">
-<h1>Credits</h1><p class="sub">Who to thank, and who to blame.</p>
+<h1>Credits</h1>
 <div class="rows" id="rows"></div>
 <p class="thanks">The animated letter background is by TheMonHub, from Discord. Thank you!</p>
 <footer>Rad, <span id="yr" style="margin:0">2026</span> &middot; <a href="../privacy/">Rules and privacy</a></footer>
 </div>
 <script>
 document.getElementById('yr').textContent=new Date().getFullYear();
-// EDIT THIS LIST to change the credits. One line per person: name, job, then a short note.
+// EDIT THIS LIST to change the credits. One line per person: name, then job.
 var CREDITS=[
- ['Jayson K.M. (Jayce)','Main coder','Built most of what you are clicking on right now.'],
- ['Reza','Second coder and UI','Made things look right, and made the House on the Bluff page.'],
- ['Rad','In charge','Pointed at things and said "not like that" until they were like that.'],
- ['Danny','Playtester and UI','Broke things so you would not have to.']
+ ['Jayson K.M. (Jayce)','Main coder'],
+ ['Reza','Second coder and UI'],
+ ['Rad','In charge'],
+ ['Danny','Playtester and UI']
 ];
 var box=document.getElementById('rows');
 CREDITS.forEach(function(c){var r=document.createElement('div');r.className='row';var b=document.createElement('b');b.textContent=c[0];var s=document.createElement('span');s.textContent=c[1];if(c[2]){var n=document.createElement('small');n.textContent=c[2];s.appendChild(n);}r.appendChild(b);r.appendChild(s);box.appendChild(r)});
