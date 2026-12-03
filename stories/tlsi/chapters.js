@@ -38,4 +38,5 @@ window.TLSI_CHAPTERS = [
   { n: 25, title: "Sixty Marks" },
   { n: 26, title: "One Point One" },
   { n: 27, title: "Have Hope for the Long Shot" },
+  { n: 28, label: "∞", title: "Epilogue" },
 ];
