@@ -196,7 +196,7 @@
 
     <section class="block" id="world-block" hidden>
       <h2>The world</h2>
-      <div class="cards" id="world"></div>
+      <div class="rows" id="world"></div>
     </section>
 
     <section class="block" id="pron-block" hidden>
@@ -394,7 +394,7 @@ var TLSI = {
   });
 
   rows('world', d.world, function(w){
-    var c = el('div', 'card'); c.appendChild(el('h3', '', w.title)); c.appendChild(el('p', '', w.text)); return c;
+    var r = el('div', 'row'); r.appendChild(el('div', 't', w.title)); r.appendChild(el('div', 'd', w.text)); return r;
   });
 
   rows('pron', d.pronunciations, function(p){
@@ -405,8 +405,10 @@ var TLSI = {
   var lb = document.getElementById('lightbox');
   rows('gallery', d.gallery, function(g){
     var b = el('button', 'shot'); b.type = 'button';
-    var im = el('img'); im.src = g.src; im.alt = g.alt || g.caption || ''; im.setAttribute('loading', 'lazy'); sized(im, g.w, g.h);
+    var im = el('img'); im.src = g.src; im.alt = g.alt || g.caption || ''; sized(im, g.w, g.h);
     // same for the patches: any file that isn't there yet just doesn't show
+    // the Patches section only shows up once at least one patch image has actually loaded
+    im.addEventListener('load', function(){ document.getElementById('gallery-block').hidden = false; });
     im.addEventListener('error', function(){ if (!im.dataset.fb){ im.dataset.fb = 1; im.src = '../../tlsi/' + g.src; return; } b.remove(); if (!document.getElementById('gallery').children.length) document.getElementById('gallery-block').hidden = true; });
     b.appendChild(im);
     if (g.caption) b.appendChild(el('span', '', g.caption));
@@ -418,6 +420,7 @@ var TLSI = {
     });
     return b;
   });
+  document.getElementById('gallery-block').hidden = true;   // shown by the first image that loads
   document.getElementById('lb-close').addEventListener('click', function(){ lb.close(); });
   lb.addEventListener('click', function(e){ if (e.target === lb) lb.close(); });
 
