@@ -1,5 +1,5 @@
 /*
-  The one top bar every page shares (except House on the Bluff and the games).
+  The one top bar every page shares (except the games).
   Put <script src="header.js"></script> (with the right ../ in front) as the first thing inside <body>.
   Change the links below and every page updates.
 */
