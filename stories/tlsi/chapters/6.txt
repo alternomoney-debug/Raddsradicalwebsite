@@ -20,7 +20,7 @@ The line goes dead.
 
 I sit up. Bare paws on the cold floor. Phone still in my paw. I stare at the wall for a while without looking at anything on it.
 
-I don't get back to sleep. I make coffee I don't drink. I sit at my desk, open the document I've been writing for three weeks, and read the same paragraph four times without any of it going in.
+I don't get back to sleep. I make coffee I don't drink. I sit at my desk, open the document I've been writing for three weeks, and read the same paragraph four times without any of it going in. Three weeks since I quit teaching. Three weeks of trying to turn myself into the kind of writer people pay to explain astrophysics. It's going about as well as you'd expect, which is to say I've rewritten the first page eleven times.
 
 At some point the sun comes up. I don't remember deciding to get dressed.
 
@@ -130,10 +130,6 @@ I look at the Vanguard up there. Too far to see as anything but lights. I've rea
 
 ## Day Two
 
-The research lab is its own building on the north end of the site, about the size of one of the smaller warehouses. Argon Industries and LP Defense Solutions logos on the side, plus a third logo I don't recognize. It doesn't look like a building with live Phengoclept in it. It looks like a place that makes parts for things that will eventually be in space.
-
-Which, I guess, is accurate.
-
 Wyaine's there at seven exactly. Same car, same tight collar, holding two cups of something that's technically coffee.
 
 "Big day," he says, handing me one. "First one's always the worst. After this you'll know where the bathrooms are, and it stops bein' terrifyin' and starts bein' a job."
@@ -142,7 +138,55 @@ Wyaine's there at seven exactly. Same car, same tight collar, holding two cups o
 
 "I do my best."
 
-He drops me at the checkpoint to the lab wing. Bejors is waiting. She's been on site three weeks already, which she tells me right away, unprompted.
+He doesn't take me to the lab. He takes me to an office.
+
+It's on the second floor of the admin block, at the end of a hallway with carpet that's trying very hard to look expensive. A little room. Beige walls. One window, facing a parking lot. A desk with a woman behind it, and on the desk, a stack of paper so thick it has its own binder clip.
+
+"Dr. Vasek," she says, without looking up. "Sit."
+
+I sit.
+
+"Badge photo first." She turns a little camera on a stand toward me. "Look at the dot."
+
+I look at the dot. The camera flashes. I blink. I know I blink, because I feel it happen right on the flash, the way you feel yourself miss a step.
+
+"Again?" I ask.
+
+"No," she says, and prints it.
+
+The badge comes out of a little slot, warm. It says ETHYN R. VASEK, PHENGOCLEPT CULTURE, LEVEL 3, and there's a picture of a fox with his eyes three-quarters closed, like he's being told a very boring story. I'm going to be wearing this for weeks. I can already tell.
+
+"Now these." She slides the stack across the desk. "Sign where it's flagged. Initial where it's tabbed."
+
+I look at it.
+
+"Is there a summary?"
+
+"The summary is page one."
+
+Page one is also forty lines long.
+
+Okay. So here's the thing about me and paperwork. I read everything. Cereal boxes. Terms of service. The little paper inside a pill bottle that unfolds into a map of somewhere. I read the whole thing, every time, because somebody wrote it, and they must have wanted it read.
+
+I read the first nine pages. Confidentiality. Non-disclosure. Intellectual property. A long section about not taking photographs, which is ironic, given my badge.
+
+Then I look up, and she's watching me with the patience of a person who has a lunch break at twelve and has done this exact math on me already.
+
+I skim the rest.
+
+There's a section seven. Something about facility clearance. Something about "provisions in the event of an operational emergency." It goes on for three pages. I read the first sentence of each paragraph, the way you'd read the first sentence of each paragraph in a student essay to see if they did the assignment.
+
+They did the assignment. It's very thorough. I sign.
+
+I initial forty-one tabs. I count. My initials start out neat and end up looking like a seismograph.
+
+"Welcome to the Initiative," the woman says, and takes the stack back, and I'll never see that stack again in my life.
+
+(Note to self, from the future: read section seven.)
+
+---
+
+Bejors is waiting at the checkpoint to the lab wing. She's been on site three weeks already, which she tells me right away, unprompted.
 
 "You're late," she says. That means I'm on time and she's been here since before breakfast.
 
@@ -156,45 +200,195 @@ He drops me at the checkpoint to the lab wing. Bejors is waiting. She's been on 
 
 ---
 
-The containment unit sits in the middle of the main floor, behind four layers of shielding I'm not cleared to touch. It's small. About the size of a carry-on bag. Inside, according to three separate systems that double-check each other every thirty seconds, is a live Phengoclept culture so tiny you'd never guess it was dangerous.
+The containment wing has an observation room.
 
-Y'shari is at the far end of the room, finishing a call. She turns like she's three items into a list she means to finish today.
+I find this out by walking into the containment wing in a full suit, sealed, sweating already, and looking up. There's a long window above the main floor. Behind it, people. A lot of people. Some in lab coats. Some in suits. A few in uniforms I don't recognize, with a patch on the shoulder I'm going to learn later means LP Defense. Bejors is up there too, with her arms folded, looking at me like I'm an experiment she's very interested in watching fail.
 
-"Ethyn," she says. "Come look at this."
+And in the middle of them, Y'shari, holding a microphone on a cable.
 
-I come look at this.
+The speaker crackles.
 
-Up close, the containment unit is less impressive than it was from across the room, which somehow makes it worse. Something this small, behind this much shielding, has been eating stars. The readout shows culture count, temperature, containment pressure.
+"Dr. Vasek," Y'shari says. "Thank you for coming."
 
-All normal. All perfectly, infuriatingly normal.
+"I didn't really have a choice. You said 'please.' You never say please."
 
-"It doesn't do much at this scale," Y'shari says. "The culture's too small to put out anything you'd notice. You won't watch it eat anything in there. But it's alive. Reproducing. Doing exactly what it does at full scale, only smaller."
+A pause. Some of the people in suits look at each other.
 
-"And what it does," I say, "is eat light."
+"There's a culture on the bench in front of you," Y'shari says, like I didn't say anything. "We'd like you to handle it. Take a sample. Tell us what you see. We've read your work. We want to watch you do it."
 
-"It metabolizes electromagnetic radiation. Mostly infrared, and the high-energy output tied to stellar thermal activity. That's why stars dim. They're not losing mass. They're losing output, converted and consumed before it can radiate out."
+"You want to watch me do it."
 
-"And then it migrates to breed, comes back, and there's twice as much of it. Which is, actually, if you think about it, kind of elegant? Like, horrible, obviously. But elegant. It's a solar panel that makes more solar panels. If you set aside the part where it's killing us-"
+"Yes."
 
-"Ethyn."
+I look at the bench. There's the containment unit. It's small. About the size of a carry-on bag. Four layers of shielding, three separate systems double-checking each other every thirty seconds. Inside, according to all three systems, is a live Phengoclept culture so tiny you'd never guess it had been eating stars.
 
-"Sorry. Setting it aside."
+"Can I ask a question?"
 
-"Everywhere we've looked," she says, looking at the unit. "Almost everywhere."
+"Go ahead."
 
-I look at her.
+"Why is the room this... sealed?"
+
+"The room is under negative pressure, with an argon atmosphere," Y'shari says. "In case of a breach. Please don't tear your suit."
+
+Okay. Argon. Like the company. I decide not to ask if that's a coincidence. Argon's inert. No oxygen. If anything in that box decides to do anything energetic, there's nothing in here for it to burn.
+
+Which means there's nothing in here for me to breathe, either.
+
+"So if I tear my suit..."
+
+"Please don't tear your suit."
+
+"Am I... expendable? Is that why I'm the one in the suit? Like, you've got a whole room of people up there and one guy down here, and the guy down here is the guy who writes study guides?"
+
+Silence on the speaker. Then Y'shari turns away from the window. She talks to the suits. I can see their mouths moving, and I can't hear any of it. They talk for a while. A long while. One of the uniforms makes a gesture like he's weighing something in each paw.
+
+"Hold on," I say. "You have to discuss it?"
+
+They keep discussing it.
+
+Eventually, the speaker clicks.
+
+"The consensus up here," Y'shari says, "is that it would be preferable if you did not die."
+
+"Preferable."
+
+"Strongly preferable."
+
+"Great. Love that. Thank you."
+
+I turn to the bench. My breath is fogging up the inside of the visor. My paws are sweating inside the gloves, and gloves don't let sweat go anywhere, so it just sits there being sweat.
+
+And then I open the unit and look inside, and every single part of me that was scared goes very, very quiet.
+
+Because there it is.
+
+It doesn't look like much. A little sealed dish. A faint haze across the bottom, the color of nothing. You could look right at it and think somebody forgot to clean it. But I put a drop on a slide, and slide the slide under the scope, and turn the scope to the right wavelength, and the screen above the bench lights up.
+
+Dots. Thousands of them. Glowing. Moving. Some jerking around, some drifting slow, all of them shining the exact same impossible shade of infrared.
+
+"Oh," I say. To myself. Into the visor. "Oh, hi. Hi there."
+
+"Dr. Vasek?" says the speaker. "Are they alive?"
+
+"They're moving."
+
+Y'shari turns to the suits. "They're alive."
+
+"Wait, no, that's... moving isn't alive, that's not how... dust moves! Smoke moves! You can't just..."
+
+She's already talking to the suits again.
+
+I spend the next nine hours in that suit.
+
+I run them through everything the lab has. Visible light, to see what they look like. Ultraviolet, to see if they care. X-ray, to see inside them.
+
+"Can you see inside them?" Y'shari asks.
+
+"No!"
+
+"Is that bad?"
+
+"It's amazing! It's terrible! It's both! They're opaque to basically everything! It's like trying to look through a brick! A really small brick that's alive!"
+
+Up in the observation room, around hour six, one of the uniforms falls asleep sitting up. Another one has his forehead on the glass. Bejors has unfolded her arms and is writing very fast on a notepad. Y'shari is still standing exactly where she started, perfectly straight, like a tent pole.
+
+Around hour eight, I try something stupid.
+
+I take one cell, on its own, on a clean slide, and I warm it. Just a little. A few degrees. I want to see what it does when it gets warm, because everything I've read says warm cells get excited, and I want to see what excited looks like.
+
+The cell flares. Bright. For about a quarter of a second, the screen goes white.
+
+And then it's dark. Not dead dark. Just... dim. Spent.
+
+I stare at it.
+
+"Dr. Vasek?"
+
+"It dumped everything," I say. "It was holding energy, and it got excited, and it just... let it all go. At once. One cell." I look up at the window. "If that's one cell, what does a tank of them do?"
+
+Up in the observation room, nobody says anything. The asleep uniform has woken up.
+
+Y'shari keys the microphone.
+
+"That's enough for today," she says. "Thank you, Dr. Vasek."
+
+---
+
+I find the observation room afterward. It's empty. Everybody's gone. Somebody left a thermos on one of the chairs, and I don't know whose it is, and I'm so hungry I open it anyway.
+
+Soup. Lukewarm. Something with beans in it. It's the best soup I've ever had in my life, and I've had some very good soup.
+
+Y'shari comes back in about halfway through. She doesn't sit. She leans on the doorframe.
+
+"That's my soup," she says.
+
+"Oh. Fudge. Sorry. I'm, I can..."
+
+"Finish it." She watches me finish it. "You did well."
+
+"I did nine hours of finding out I can't see inside a cell."
+
+"You did nine hours of finding out what it does when it's warm. Nobody on this site has done that on one cell." She looks out the window at the empty containment floor. "Bejors has done it on batches. You did it on one."
+
+I put the thermos down.
+
+"Can I ask you something?"
+
+"You've been asking me things since six this morning."
+
+"Why me? Really. There have to be a hundred people who know more about Phengoclept than I do. I write study guides. Three weeks ago I quit teaching middle school science because I didn't think a school was a place I belonged. I'm trying to get into astrophysics writing. That's my big plan. That's the whole plan. So why is it me in the suit?"
+
+She thinks about it. For a long time. Longer than I expect.
+
+"Two hundred biologists are working on this," she says finally. "All over the world. Right now. Tonight. Most of them are better at the biology than you."
+
+"Oh. Okay. Thanks."
+
+"And every one of them does exactly what they're told. They follow the protocol, they file the report, and nothing in the report is anything I didn't already know." She looks at me. "The protocol says you image a sample at standard temperature. You warmed one. Why?"
+
+"Because..." I stop. I actually have to think about it. "Because I asked myself what I'd do if I were one. If I were a cell, full of light, sitting in a dish. What would get me going? And the answer was, I'd want to be warm. So I made it warm."
+
+"If you were a cell."
+
+"It's a classroom thing." My ears are getting hot. "You've got thirty kids, it's two in the afternoon, nobody's listening. So you get a beanbag. You throw it at somebody, and whoever catches it has to answer. If you were a raindrop, where would you go? If you were a magnet, what would you want to stick to? If you were the moon, why wouldn't you fall down? And it's a silly game, but they answer, and half the time they're right, because the question makes them stand where the thing is standing. I did it for years. I guess I never stopped."
+
+"You also answered three questions today before anybody up there asked them."
+
+"That's a classroom thing too. Kids ask the same nine questions every year. You start answering them on the way in, so you can get to the tenth one."
+
+She nods slowly, like I've just confirmed something she already wrote down.
+
+"The really smart ones," she says, "would have done exactly what the protocol said, perfectly, and found nothing. You're smart in a different direction. You go sideways. You ask the dish what it wants." She pushes off the doorframe. "Out there, nobody's going to hand anybody a protocol. I need somebody who goes sideways."
+
+"So I'm here because I'm a little bit dumb."
+
+"You're here because you're a teacher," Y'shari says. "Some days that looks the same."
+
+"That's... that's not a reason to put a guy in an argon room."
+
+"No," she agrees. "It's the reason I asked. The argon is somebody else's reason."
+
+She turns to go. Then she stops, and looks back out the window at the bench where the unit is.
+
+"Everywhere we've looked," she says. "Almost everywhere."
+
+I know what she means. Every star anybody's pointed a telescope at, the line's there and the line is growing. Every star but one.
 
 "ASI," I say.
 
 "ASI," she agrees.
 
-We work through the day. Real work, the kind that eats hours without telling you. By the time Wyaine sticks his head into the lab wing to ask if anybody wants a ride back to the dorms, it's well past dark and neither Bejors nor I have noticed.
+She leaves.
 
-"You two live in here now?" he asks.
+I sit there with her empty thermos and the badge with my eyes three-quarters closed, and I think about section seven, and then I stop thinking about it, because it's nine at night and I've been in a suit all day.
 
-"Apparently," I say.
+Wyaine's waiting in the car.
 
-"I'll come back in an hour. Try and remember you got legs."
+"How'd it go?" he asks.
+
+"I ate the boss's soup."
+
+He thinks about that. "Bold."
 
 ## Day Three
 
@@ -322,6 +516,72 @@ She gives me a long look. The one she uses to decide whether something's worth w
 
 ---
 
+There's a problem with the plan, which is that we don't have the right tools.
+
+The lab has calipers. Good ones. Locked in a cabinet, and to unlock the cabinet you fill out a requisition form, and the requisition form goes to a procurement office, and the procurement office, according to the very tired woman who runs it, "turns things around in about three weeks."
+
+"We have seven days," I tell her.
+
+"Then you'll want to file it today," she says.
+
+Wyaine listens to this whole exchange with his arms folded. When we're back in the hallway, he says, "Fennick's closes at nine."
+
+"What's Fennick's?"
+
+He looks at me like I just asked what the sky is.
+
+Fennick's turns out to be a hardware store forty minutes down the road, in a strip mall with half its lights out. It's eight-fifteen when we pull in. There are three other cars in the lot, and one of them is on blocks.
+
+Inside, it's enormous and warm and smells like sawdust and rubber, and there's soft music playing that I think was written specifically to be played in hardware stores and nowhere else. Wyaine grabs a cart. He knows exactly where he's going. I follow him down an aisle, then another, and watch him fill the cart like he's done this a thousand times, which, I'm starting to understand, he has.
+
+Feeler gauges. Two sets, in case one's off. A dial indicator with a magnetic base. A little granite block he calls "the flat," which weighs about as much as a small child and which he says is the only thing in the store that's truly flat.
+
+Okay. Why would a rock be flatter than steel?
+
+I stand in the aisle and actually work it out, while he waits. Steel moves when it gets warm. Not much, but some. A steel plate in a warm room and the same plate in a cold room are two slightly different plates. Granite barely moves at all. It's a rock that spent a few million years under a mountain, being squeezed, and it's done changing its mind about its shape. So if you want to know whether a tray is a hair off, you put it on something that's never going to be a hair off.
+
+"Oh, that's good," I say out loud. "That's really good. You're measuring against a mountain."
+
+"I'm measurin' against the flat," Wyaine says, and keeps pushing the cart. Duct tape. A lot of duct tape.
+
+"What's the duct tape for?"
+
+"Somethin'," Wyaine says. "There's always somethin'."
+
+He lines up the gauges on the checkout belt with the care of a man setting a table. The kid at the register looks at the pile, then at us, then at the pile again.
+
+"Big project?" the kid asks.
+
+"Savin' the world," Wyaine says.
+
+"Cool," the kid says, the way you say cool to somebody who just told you something you've decided not to believe, and scans the duct tape.
+
+I am not, at that moment, helping. I'm standing at the little rack of candy by the register, because there's a brand of sour gummies there I haven't seen since I was maybe ten years old. Green and orange, shaped like little worms, with sugar on them so sharp it hurts your tongue. My grandmother used to keep a bag in her purse.
+
+I pick up one bag. I turn it over and read the back, because of course I do. Sugar, corn syrup, gelatin, and then, near the end, citric acid and malic acid. So that's the sour. Two different acids, sprinkled on the outside, so they hit your tongue before the sugar does. Somebody did that on purpose. Somebody designed the order you taste things in.
+
+I pick up four more.
+
+Wyaine looks at the five bags of candy on the belt next to his granite block.
+
+"Those for science?" he asks.
+
+"Yes," I say, with total confidence.
+
+He pays for all of it. He won't let me. "Company card," he says. "Company's savin' the world. Company can buy you some worms."
+
+We eat two bags in the car on the way back. (Thirty-one worms each, roughly. I count the first bag. I give up on the second, because Wyaine eats them in pairs and it skews the data.) Sour worms, in the dark, on an empty highway, with a hundred kilos of granite in the trunk and the radio playing something old. He doesn't talk much. Neither do I. It's the most normal hour I've had in a week.
+
+At one point he looks over at me, chewing.
+
+"You do this a lot? Science with candy?"
+
+"Every time I can get away with it."
+
+"Huh," he says, and takes another worm. "I think I'd've liked school better with you."
+
+---
+
 Wyaine turns out to be, against everything I expected walking in, really good at this.
 
 Not at the science, exactly. He doesn't know the words. He keeps calling the calipers "the pinchy thing," no matter how many times I correct him. (Four times. I correct him four times. I'm aware this is a me problem.) Once he calls the whole containment wing "the scary room," and Bejors hears it and adopts it immediately and forever.
@@ -364,6 +624,20 @@ Bejors looks between us with an expression I can't quite read. Somewhere between
 
 "I'll take a sandwich," Wyaine says. "I'm starvin'."
 
+He gets the sandwich. He also gets a line in the batch log, because I write it up that night, and I write it up properly.
+
+THE WYAINE HYPOTHESIS: TRAY-TO-TRAY VARIATION AS THE SOURCE OF PROPAGATION DRIFT. CONFIRMED.
+
+Capital letters. His name first.
+
+The next morning he reads it off my screen over my shoulder, with his technically-coffee, and says, "Huh. That's me."
+
+"That's you."
+
+"Thus provin' the Wyaine hypothesis," he says, trying it out. Then he says it again, quieter, like he's checking it fits.
+
+He pretends not to care. He reads it three more times before Bejors kicks him out of the lab wing.
+
 ## Day Six
 
 The bad trays come out of rotation and the propagation numbers settle almost right away. That should feel like more of a win than it does. There are still seven days to the launch window, and a hundred smaller problems lined up behind this one, each waiting its turn.
@@ -397,6 +671,24 @@ I take a spot at the back with a clipboard I'm not using, because Bejors has alr
 "Wyaine's the reason," I say. "Really. It was the trays. He found the trays. I just, I wrote things down. I'm a very good writer-downer."
 
 "Dr. Vasek," Y'shari says, "is being modest on purpose."
+
+"I'm not! I'm really not. But, okay, since you're all here, and since you're going to be sitting on top of a lot of it, can I just..." I hold up my clipboard like it's a little whiteboard. I can't help it. Six people in a row, all looking at me. My body thinks it's two in the afternoon in a classroom. "So. Phengoclept. Imagine a really, really tiny solar panel. Okay? Smaller than you can see. And it eats light, and it gets full, and then it wants to go somewhere and make more tiny solar panels. That's it. That's the whole animal. And the engine is basically just us telling it where to go. Does that make sense? Does everybody feel okay with that so far?"
+
+They feel okay with that. They are, between them, a pilot, two engineers, a medic and two scientists. They feel very okay with that.
+
+The Lead Scientist leans toward Y'shari, without taking her eyes off me, and says something, quietly, in Indonesian.
+
+"*Kenapa dia bicara sama kita seperti anak-anak?*"
+
+Y'shari answers her in Indonesian too, without missing a beat, without even turning her head.
+
+"*Sabar. Nanti kamu terbiasa.*"
+
+I know one word in that whole exchange. It's from the laminated sheet my tutor gave me, back when I thought I'd learn the language in a summer. It's *anak*. It means child.
+
+I decide not to think about which way it was pointing.
+
+"You're doing great," Y'shari tells me, in my language, in exactly the voice you'd use on somebody who isn't.
 
 The Pilot is a lean, tired-eyed man who looks at everything like it might need landing. The Software Engineer is a woman with a laptop she is not going to put down. The Medic hands me a business card without ceremony. The Mechanical Engineer nods once and gives me nothing. The Lead Scientist shakes my paw briskly and is already looking past me at the far end of the bay.
 
