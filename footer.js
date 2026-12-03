@@ -10,8 +10,6 @@
     var f = document.createElement('footer'); f.className = 'sf';
     function text(t){ var s = document.createElement('span'); s.textContent = t; f.appendChild(s); }
     function link(t, h){ var s = document.createElement('span'), a = document.createElement('a'); a.href = root + h; a.textContent = t; s.appendChild(a); f.appendChild(s); }
-    text('House on the Bluff Records, an unincorporated partnership of musicians, ' + new Date().getFullYear());
-    text('Made by Jayce and R, Budiworo, J.');
     text('ASCII background by TheMonHub on Discord');
     link('Site credits', 'credits/');
     link('Rules and privacy', 'privacy/');
