@@ -156,7 +156,7 @@
     <section id="gate">
       <h1>Fleet War</h1>
       <p class="msg" id="gatemsg">Loading...</p>
-      <div class="row" style="margin-top:20px"><button type="button" id="gate-signin" class="go" hidden>Sign in with Discord</button><button type="button" id="gate-guest" hidden>Play as a guest</button></div>
+      <div class="row" style="margin-top:20px"><button type="button" id="gate-signin" class="go" hidden>Sign in</button><button type="button" id="gate-guest" hidden>Play as a guest</button></div>
     </section>
 
     <!-- HOME -->
@@ -477,7 +477,7 @@
   function renderArmory(){
     $('adminbox').hidden = !RadAuth.isAdmin;
     var host = $('armory'); if (!WAL){ host.textContent = ''; return; }
-    if (WAL.guest){ $('coins').textContent = ''; $('coinnote').textContent = 'Guests can play everything, but coins, scores and the shop need a Discord account. Open your name at the top and choose Upgrade with Discord to keep your progress.'; host.innerHTML = ''; return; }
+    if (WAL.guest){ $('coins').textContent = ''; $('coinnote').textContent = 'Guests can play everything, but coins, scores and the shop need an account. Open your name at the top and choose an Upgrade option to keep your progress.'; host.innerHTML = ''; return; }
     $('coins').textContent = WAL.coins + ' coins';
     $('coinnote').textContent = 'Win games with 2 or more real players to earn coins (' + WAL.earned_today + ' of ' + WAL.daily_cap + ' earned today). Shop weapons are side-grades: each one trades something away.';
     host.innerHTML = '';
@@ -1211,7 +1211,7 @@
       var w = m.winner_team == null ? 'Nobody won.' : 'Team ' + (m.winner_team + 1) + ' (' + S.players.filter(function(p){ return p.team === m.winner_team; }).map(function(p){ return p.name; }).join(', ') + ') took the ocean.';
       $('endtitle').textContent = m.winner_team === S.me.team ? 'Victory!' : 'Game over'; $('endsub').textContent = w + ' Every fleet is revealed on the map.';
       var humans = S.players.filter(function(p){ return !p.bot; }).length, pay = me && me.payout;
-      $('endcoins').textContent = pay ? '+' + pay + ' coins' : (RadAuth.profile && RadAuth.profile.guest ? 'Guests do not earn coins or scores. Sign in with Discord to keep them.' : humans < 2 ? 'No coins this time: coins only come from games with 2 or more real players.' : 'No coins this time: the game was over too quickly, or you hit today\'s limit.');
+      $('endcoins').textContent = pay ? '+' + pay + ' coins' : (RadAuth.profile && RadAuth.profile.guest ? 'Guests do not earn coins or scores. Sign in to keep them.' : humans < 2 ? 'No coins this time: coins only come from games with 2 or more real players.' : 'No coins this time: the game was over too quickly, or you hit today\'s limit.');
       if (!render.walletDone){ render.walletDone = true; loadWallet(); }
       if (!render.endShown){ render.endShown = true; setTimeout(function(){ banner(m.winner_team === S.me.team ? 'VICTORY' : 'DEFEAT', m.winner_team === S.me.team ? 'win' : 'lose', 2200); }, 400); }
     } else { render.endShown = false; render.walletDone = false; }
@@ -1292,7 +1292,7 @@
     if (started) return;
     if (!RadAuth.enabled) return gate('Accounts are not switched on yet, and Fleet War needs one.', false);
     if (!RadAuth.loaded) return;
-    if (!RadAuth.user) return gate(((new URLSearchParams(location.search).get('room')) ? 'You were invited to a room. ' : '') + 'Sign in with Discord, or just play as a guest (no account, works at school).', true);
+    if (!RadAuth.user) return gate(((new URLSearchParams(location.search).get('room')) ? 'You were invited to a room. ' : '') + 'Sign in, or just play as a guest (no account, works at school).', true);
     if (!RadAuth.profile) return gate('Pick a username first, then come back to this page.', false);
     started = true; start();
   });

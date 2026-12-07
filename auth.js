@@ -1,7 +1,7 @@
 /*
   RadAuth: the login system for raddwastaken.art.
   Needs config.js loaded first. If config.js is blank, nothing here does anything.
-  Passwords never touch this site: people sign in with Discord (or an emailed link),
+  Passwords never touch this site: people sign in with Discord, GitHub or Google (or an emailed link),
   and Supabase handles the rest.
 */
 (function(){
@@ -44,7 +44,7 @@
       ]).then(function(a){
         R.profile = (a[0] && a[0].data) || null;
         R.isAdmin = !!(a[1] && a[1].data === true);
-        // a guest who has since signed in with Discord stops being a guest
+        // a guest who has since linked a real account stops being a guest
         if (R.profile && R.profile.guest && R.user.is_anonymous === false){
           return Promise.resolve(R.sb.rpc('bs_upgrade_profile')).then(function(){ R.profile.guest = false; }, function(){});
         }
@@ -55,9 +55,14 @@
     });
   }
 
-  R.signInDiscord = function(){
-    return R.sb.auth.signInWithOAuth({ provider: 'discord', options: { redirectTo: here() } });
+  // sign-in providers: which ones show is set by PROVIDERS in config.js
+  var NAMES = { discord: 'Discord', github: 'GitHub', google: 'Google' };
+  R.providers = (cfg.PROVIDERS || ['discord']).filter(function(p){ return NAMES[p]; });
+  R.providerName = function(p){ return NAMES[p] || p; };
+  R.signInWith = function(provider){
+    return R.sb.auth.signInWithOAuth({ provider: provider, options: { redirectTo: here() } });
   };
+  R.signInDiscord = function(){ return R.signInWith('discord'); };
   R.guestEnabled = cfg.GUEST_LOGIN !== false;
   R.signInGuest = function(name){
     var have = R.user ? Promise.resolve({ data: { user: R.user } }) : R.sb.auth.signInAnonymously();
@@ -67,7 +72,8 @@
       return R.setUsername(name);
     });
   };
-  R.linkDiscord = function(){ return R.sb.auth.linkIdentity({ provider: 'discord', options: { redirectTo: here() } }); };
+  R.linkWith = function(provider){ return R.sb.auth.linkIdentity({ provider: provider, options: { redirectTo: here() } }); };
+  R.linkDiscord = function(){ return R.linkWith('discord'); };
   R.signInEmail = function(email){
     return R.sb.auth.signInWithOtp({ email: email, options: { emailRedirectTo: here() } });
   };
@@ -164,11 +170,13 @@
       dlg.appendChild(el('h2', '', 'Sign in'));
       dlg.appendChild(el('p', '', 'Comment on comics, save your place, and get on the leaderboards. There is no password to remember.'));
       var row = el('div', 'ra-row');
-      row.appendChild(btn('Continue with Discord', 'solid', function(){ say(''); R.signInDiscord(); }));
+      R.providers.forEach(function(p, i){
+        row.appendChild(btn('Continue with ' + R.providerName(p), i === 0 ? 'solid' : '', function(){ say(''); R.signInWith(p); }));
+      });
       dlg.appendChild(row);
       if (R.guestEnabled){
         var g = el('div', 'ra-row'); g.appendChild(btn('Play as a guest', '', function(){ R.open('guest'); })); dlg.appendChild(g);
-        dlg.appendChild(el('small', '', 'No account needed, and it works where Discord is blocked. Guests can play every game, but they do not get coins, scores, or comments.'));
+        dlg.appendChild(el('small', '', 'No account needed, and it works where sign-in sites are blocked. Guests can play every game, but they do not get coins, scores, or comments.'));
       }
       if (cfg.EMAIL_LOGIN){
         dlg.appendChild(el('p', '', ''));
@@ -216,13 +224,13 @@
 
     if (kind === 'account'){
       dlg.appendChild(el('h2', '', R.profile ? R.profile.username : 'Your account'));
-      dlg.appendChild(el('p', '', R.profile && R.profile.guest ? 'Guest account. You can play everything, but no coins, scores, or comments. Sign in with Discord to keep your progress and unlock those.' : 'Signed in.'));
+      dlg.appendChild(el('p', '', R.profile && R.profile.guest ? 'Guest account. You can play everything, but no coins, scores, or comments. Sign in to keep your progress and unlock those.' : 'Signed in.'));
       var r3 = el('div', 'ra-row');
       if (R.profile){
         var pa = el('a', 'ra-btn solid', 'View my profile'); pa.href = R.profileUrl(R.profile.username); pa.style.textDecoration = 'none';
         r3.appendChild(pa);
       }
-      if (R.profile && R.profile.guest) r3.appendChild(btn('Upgrade with Discord', 'solid', function(){ R.linkDiscord(); }));
+      if (R.profile && R.profile.guest) R.providers.forEach(function(p){ r3.appendChild(btn('Upgrade with ' + R.providerName(p), 'solid', function(){ R.linkWith(p); })); });
       r3.appendChild(btn('Sign out', '', function(){ R.signOut().then(function(){ dlg.close(); }); }));
       var armed = false;
       var del = btn('Delete my account', 'danger', function(){

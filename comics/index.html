@@ -359,7 +359,7 @@ var COMICS = [
     $('comments').hidden = false;
     $('layout').classList.add('has-comments');
     $('cbody').addEventListener('input', function(){ $('ccount').textContent = $('cbody').value.length + ' / 1000'; });
-    $('csignin').addEventListener('click', function(){ if (RadAuth.profile && RadAuth.profile.guest) RadAuth.linkDiscord(); else RadAuth.open('signin'); });
+    $('csignin').addEventListener('click', function(){ RadAuth.open(RadAuth.profile && RadAuth.profile.guest ? 'account' : 'signin'); });
     $('cform').addEventListener('submit', function(ev){
       ev.preventDefault(); msg('');
       var body = $('cbody').value.trim();
@@ -380,7 +380,7 @@ var COMICS = [
     var guest = !!(RadAuth.profile && RadAuth.profile.guest), signedIn = !!RadAuth.user && !guest;
     $('cform').hidden = !signedIn;
     $('csignin').hidden = signedIn;
-    $('csignin').textContent = guest ? 'Upgrade with Discord to comment' : 'Sign in to comment';
+    $('csignin').textContent = guest ? 'Sign in to comment' : 'Sign in to comment';
     $('chead').textContent = 'Comments on page ' + page;
     $('cnote').textContent = signedIn ? 'Be decent. I can remove anything.' : (guest ? 'Guests can read comments but not post them.' : 'Anyone can read. Sign in to join in.');
     var token = ++cTok;
