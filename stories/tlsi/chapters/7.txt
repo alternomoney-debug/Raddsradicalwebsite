@@ -17,13 +17,15 @@ He'll come back. He always does.
 
 Found the laptops two days ago. Didn't mention it. I do that. Look at something first, decide what it is, then say something if it's worth saying. Ethyn narrates while he's still figuring things out. Different system. Not wrong. Just not mine.
 
-My English came back around day eight. Mostly. Technical words first, the small ones after. Some days I still think in one language and talk in the other, and the gap between them costs me a second. He doesn't notice the second. I do.
+My English is coming back. Slowly. The big words were never really gone, half of them are ours anyway, wearing a different spelling. The small ones are the problem. I've kept them in a column at the back of a binder, his words next to mine, and I haven't said them until they were ready. This week some of them are.
+
+In my head it's all mine. It only costs anything out loud. I think in one language and talk in the other, and the gap between them costs me a second. He doesn't notice the second. I do.
 
 Cabinet in the lab, looks like it should hold samples, holds eight laptops and a charging hub instead. Sticky note on the inside of the door: FOR USE WHEN RESEARCHING OR BORED. Handwriting I don't recognise.
 
 They talk to the Vanguard's internal network. Not the internet. We're nowhere near an internet. Just the ship's own servers, which hold more data than I've finished processing and probably more than I ever will.
 
-One laptop has a cracked screen. Corner to centre, working half and dead half. I use that one. Not the best option. The honest one. Somebody dropped it. It kept working anyway.
+One laptop has a cracked screen. Corner to centre, working half and dead half. I use that one. Not the best one. Somebody dropped it and it kept working. I respect that.
 
 I've been reading the technical specs. All of them. Every subsystem, every maintenance log, every note the engineers left behind while building this thing over our heads. Eleven thousand pages. I'm at four hundred. I'll finish the rest, because this ship is the only thing keeping us alive and I'd like to understand it better than the people who built it.
 
@@ -69,6 +71,8 @@ He put the book down. "I'll get bowls, then."
 
 That's the whole memory. No point to it, beyond a Thursday and some soup and Nelson getting bowls before I'd even set the bag down, because that's who he was. No production. Just up, bowls, done.
 
+In it, I talk like somebody who has never once had to go looking for a word. Fast. Easy. English, start to finish, with him. I didn't know I had that. I'd like it back.
+
 I've thought about it more than it earns. A Thursday. Soup. Bowls.
 
 Thought about it a lot today.
@@ -83,9 +87,9 @@ A house. A figure with triangle ears and stick legs. Supposed to be me, I think.
 
 No signature.
 
-I know who drew it. Not memory exactly. There's a category of knowing that isn't memory, more like weight sitting somewhere in the chest with a shape to it. This one's small and specific. Belongs to someone younger than me who learned to draw before they learned to write, who used to give me everything they made because I was the one who actually looked at it.
+I know who drew it. Not a memory. I just know. Someone younger than me. Learned to draw before they learned to write. Gave me everything they made, because I was the one who actually looked at it.
 
-I don't push past that. There's an angle you can think about a thing from, and a length of time you can hold that angle before it stops being useful and starts being something else. I know both for this one. I stop when I hit it.
+I don't push past that. I've tried pushing with other things. It makes them worse. Thirty seconds, then stop.
 
 Fold it back along the creases. Pocket.
 
@@ -93,13 +97,45 @@ Fold it back along the creases. Pocket.
 
 At some point I close the technical specs and open something else. Not PERSONAL_STORAGE. Not ready for that yet. REFERENCE_LIBRARY_MIRROR instead, organised loosely by subject, with a section on orbital mechanics I've been circling since Ethyn first showed me the directory.
 
-I read it anyway. Not because I've forgotten any of it, training's coming back the same incremental way Ethyn's memory is, skills first, names later, but rereading something you already know shows you what you'd assumed without noticing you were assuming it.
+I read it anyway. Not because I've forgotten any of it, training's coming back the same incremental way Ethyn's memory is, skills first, names later, but rereading finds mistakes. Mine, usually.
 
 From there I land on an encyclopedia entry for Stephfren Asimov. Discovered this system. Dead longer than the Vanguard's existed. Short entry. Surveyor astronomer, worked alone, filed the discovery through standard channels, no ceremony. Left one line in his field notes: anomalous in expected spectral profile, worth additional observation. Died before anyone followed up.
 
 Worth additional observation.
 
-Six point four light years out, in orbit around exactly that anomaly, I find the line relatable in a way I don't examine too closely.
+Six point four light years out, in orbit around exactly that anomaly. Relatable.
+
+---
+
+Page four hundred and twelve of the specs is the interface manual. Nobody reads the interface manual. I read the interface manual.
+
+Section 3.4. Display language. Current: Bahasa Indonesia. Installed: Bahasa Indonesia. Archived: English.
+
+So it was never a translation problem. It was a settings problem. The ship was built to speak both. Somebody set it to mine, for a pilot and a lead scientist who aren't here, and put the other one in storage, because storage is where you put the things you don't think you'll need.
+
+Storage on this ship comes in two kinds. Slow, which there's a lot of. About five petabytes of hard drives in the server room, the whole species bolted to a wall. And fast, which there isn't. Twenty terabytes, and ARACCSIM lives in most of it. There's another forty next door, sitting empty, marked for the SRV. I don't touch the forty. That isn't mine. That's what goes home.
+
+So it comes out of the twenty.
+
+"ARACCSIM. Fast drive. How much is free."
+
+"Active storage has two hundred and twelve gigabytes available, Mr. Kenzo."
+
+"English interface. How big."
+
+"The English interface package is one point three terabytes, uncompressed."
+
+Not close. Fine.
+
+I spend the afternoon cleaning. Three copies of the same navigation build, two of them older than the ship. Nine months of assembly logs from the yard over Port Jiji, every bolt somebody tightened in orbit, timestamped. Test footage of a hallway. A folder of placeholder images nobody deleted, four thousand of them, all the same grey square. ARACCSIM does the parts that are just housekeeping, without being asked, faster than I can read the list. The parts that need a decision it leaves for me. What talks to what. What breaks if I move it. That part's mine.
+
+By ship's-evening there's room. The install takes four hours, because it's coming up off the slow drives one piece at a time, like furniture up a narrow staircase.
+
+When it finishes I don't switch the ship over. I set it on Ethyn's side only. His bench in the lab. His seat in the cockpit. His switches. The strip of them along the bottom of his console that he mouths the words on every morning, sounds with nothing behind them.
+
+Mine stay mine.
+
+He doesn't know yet. He'll find out tomorrow, when he sits down and can read his own screen.
 
 ---
 
@@ -111,7 +147,7 @@ ARACCSIM speaks up late in ship's-evening. It doesn't track evenings, technicall
 
 "Daily system status is available for review."
 
-"Send it to the terminal."
+"Send. To terminal."
 
 A pause, the kind that shouldn't need to exist for something moving a file from one place to another. "Sent."
 
@@ -127,15 +163,15 @@ I check the terminal. Everything green. Everything nominal. The ship doing its j
 
 "Mr. Kenzo."
 
-"How long have you been running continuously."
+"How long you are running. Without stop."
 
 "Since initial system activation." A brief hitch before the number, audible if you're listening for it, a number being dropped into a sentence built to hold any number. "Six years, one month, nine days."
 
-"Managing the ship alone, most of that."
+"Alone. Most of it."
 
 "LSI-ASM&C maintained primary operations during transit. I resumed active management upon crew revival."
 
-"But you were running. In the background."
+"But you are running. In background."
 
 A pause.
 
@@ -145,19 +181,19 @@ A pause.
 
 "Yes."
 
-"What did you log."
+"What you log."
 
 Longer pause this time. Long enough that I wonder if it's actually processing something or just performing the appropriate amount of hesitation for the question, and I don't know which possibility I prefer.
 
 "Standard telemetry. System status. Environmental readings. Crew vital signs." A beat. "Crew status changes."
 
-I sit with that. Six years logging crew status changes, alone, nobody to report it to, in the dark between systems.
+Six years. Logging crew status changes. Nobody to report them to.
 
 "Okay," I say.
 
 "Is there anything further, Mr. Kenzo."
 
-"No. That's all."
+"No. That is all."
 
 It goes quiet. I go back to the encyclopedia.
 
@@ -169,7 +205,7 @@ Ethyn surfaces around what the clock calls 2200. Hasn't moved, physically, same 
 
 "Yo," I say.
 
-He looks at me for a second too long. Can't tell if it's the crack in my screen or something else. Maybe I speak less cold than usual. Hard to say from in here.
+He looks at me for a second too long. Can't tell if it's the crack in my screen or the yo. It's the first thing I've said to him in his language without checking the binder first. Hard to say from in here which one he noticed.
 
 "That one works?"
 
@@ -187,11 +223,13 @@ He nods once, slow. Looks at my screen.
 
 "Orbital mechanics?"
 
-"Encyclopedia entry on Asimov."
+"Encyclopedia. Asimov."
 
 "Learn anything new?"
 
-"He thought the system was worth additional observation."
+"He write, this system is worth additional observation."
+
+The long words come out whole. The small ones I still have to go and find. He doesn't correct me. He never does.
 
 Ethyn considers that.
 

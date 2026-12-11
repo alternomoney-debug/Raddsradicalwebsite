@@ -94,7 +94,7 @@ Good question. What happens to an Asicell that gets thrown out the back alive?
 
 At hour five, the stack starts to tick.
 
-A faint sound through the bulkhead. A rhythm. Not quite steady. Like a clock that's been told it's late. *Tick.* Pause. *Tick.* Then two together. Then one. Then something in between. The spin motors, running rough on a cold start, exactly like I was warned. I put that warning in the drawer in the server room. Later has now come to collect it.
+A faint sound through the bulkhead. A rhythm. Not quite even. Like a clock that's been told it's late. *Tick.* Pause. *Tick.* Then two together. Then one. Then something in between. The spin motors, running rough on a cold start, exactly like I was warned. I put that warning in the drawer in the server room. Later has now come to collect it.
 
 "That's the rough part," Petryn says in my ear. Warm. A little out of breath. "I'm on it, man. It's just the housing talkin'."
 
@@ -154,7 +154,7 @@ I said yes once already, in this room. Turns out I can keep saying it.
 
 ---
 
-The burn starts so quietly I'm not sure it has.
+The burn starts so softly I'm not sure it has.
 
 I'm in Lab B with my paws flat on the bench and my eyes on a screen, and nothing moves. No shove. No roar. For the first minute the ship is still weightless. The only proof that something huge just started is a number on ARACCSIM's readout that isn't zero anymore.
 
@@ -188,7 +188,7 @@ Somewhere at the back of the ship, a thousand and nine motors are doing what Kal
 
 Hour twenty-three. Hour twenty-five. I stop saying the times out loud. Maslin asked me to. And the sound of them is starting to do things to the room.
 
-I eat when somebody hands me a tube. Marsh reads the stack temperature every ten minutes, in a voice she's clearly decided is neutral and isn't. Maslin watches the fuel readout and says, "forty percent of the way to a boring day," and then, quietly, to nobody, "please be boring."
+I eat when somebody hands me a tube. Marsh reads the stack temperature every ten minutes, in a voice she's clearly decided is neutral and isn't. Maslin watches the fuel readout and says, "forty percent of the way to a boring day," and then, under his breath, to nobody, "please be boring."
 
 The tracking panel shows a row of dots in the back housings. Green and still since the thaw started. Asleep. Waiting, in the dark, the way they've waited for months.
 
@@ -294,13 +294,13 @@ Bad news: we're about to set two-thirds of it on fire on purpose.
 
 "That's the sweetest thing I ever heard from a man with no inflection," Petryn says. "All right. Do it."
 
-I look at Marsh on the cockpit camera. Very still. Both paws on the controls. She has the face of somebody who's waited a long time for somebody else to make a decision, and just realized she wouldn't want it any other way.
+I look at Marsh on the cockpit camera. Very still. Both paws on the controls. She doesn't say anything. She's waiting for me.
 
 "Dr. Vasek," she says. "Your authority."
 
 "Spend six," I say.
 
-It's the shortest sentence I've said in a month. It drops into the room like a stone into still water, and the ripples go all the way out.
+It's the shortest sentence I've said in a month.
 
 "Logged," ARACCSIM says. "Pulse rate increasing past rated maximum. Efficiency declining. Estimated flush completion, two hours and ten minutes."
 
@@ -342,7 +342,7 @@ The clock on the wall says twenty-eight hours and nine minutes. I'm standing in 
 
 Eleven against nineteen. I know how to do that one. I wish I didn't.
 
-The ship shudders. A tube walks itself off a shelf, drops, bounces once on the grate, and rolls into a corner, and nobody reaches for it. Jinzhou says, "Pulse rate holding." Petryn says, from a long way off, "She's walkin', but she's still walkin' *straight*, man, she's still straight, keep it comin'." Marsh says a sentence I've never heard her say, with a word in it she's clearly been saving up for years. Maslin is saying something quietly, over and over. When I listen, I realize he's counting backward from a hundred.
+The ship shudders. A tube walks itself off a shelf, drops, bounces once on the grate, and rolls into a corner, and nobody reaches for it. Jinzhou says, "Pulse rate holding." Petryn says, from a long way off, "She's walkin', but she's still walkin' *straight*, man, she's still straight, keep it comin'." Marsh says a sentence I've never heard her say, with a word in it she's clearly been saving up for years. Maslin is saying something under his breath, over and over. When I listen, I realize he's counting backward from a hundred.
 
 "Revised," ARACCSIM says. "Housing temperatures are rising with pulse rate. The Asicell advance has accelerated. Valve contact in nine minutes."
 
@@ -414,7 +414,7 @@ And the clocks stop.
 
 The silence is enormous.
 
-It's not like the cold shutdown, when the ship went quiet because something got taken away. This one has an edge on it. Like a held breath finally let go. The shaking leaves the room like somebody unplugged it. What's left underneath is a hum. Low. Steady. And a gentle weight that isn't going anywhere. The ship is still burning. It's just burning the way a ship is supposed to. Toward somewhere, instead of at something.
+It's not like the cold shutdown, when the ship went quiet because something got taken away. This one has an edge on it. The shaking leaves the room like somebody unplugged it. What's left underneath is a hum. Low. Even. And a gentle weight that isn't going anywhere. The ship is still burning. It's just burning the way a ship is supposed to. Toward somewhere, instead of at something.
 
 Dust settles on the grate. The tube in the corner stays in the corner. I put my paw down on the bench. It's shaking. I leave it there.
 
@@ -466,7 +466,7 @@ A pause. A flourish.
 
 "Yes," ARACCSIM says. "It is a good one."
 
-I think I'll remember that one for a long time.
+I'm going to remember that one.
 
 ---
 
@@ -520,7 +520,7 @@ I pick up the pencil. Under *32 / 56 ± 6*, I write one more line. Small. In the
 
 *Done at 28:20. Going home.*
 
-I look at it for a long time.
+I look at it. I read it twice.
 
 Then I put the pencil down and tell the ship, very sincerely, "Thank you."
 

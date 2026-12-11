@@ -23,7 +23,7 @@ There's something else on here.
 
 Lots of something elses, actually. Scattered all over the field of view. No clumping. No pattern. They're not hanging around the Phengoclept, they're not avoiding it, they're just... there.
 
-Dust? No. Dust is junk. Dust comes in every shape and size you can imagine. These are all roughly the same size. And they have structure. Insides. Layers.
+Dust? No. Pollen? Out here? No. Dust is junk. Dust comes in every shape and size you can imagine. These are all roughly the same size. And they have structure. Insides. Layers.
 
 Structure doesn't happen by accident at this scale.
 
@@ -77,6 +77,8 @@ Oh.
 
 Oh!
 
+Okay, kid version. The Phengoclept leaves a glowing trail of breadcrumbs wherever it goes. This thing eats breadcrumbs. And if you follow breadcrumbs long enough, you find the guy dropping them.
+
 The bathtub. The drain. I've been hunting for the drain for two days, and it's been sitting on the same slide as everything else, being blue and red and green at me.
 
 "That would mean," Jinzhou starts.
@@ -99,7 +101,7 @@ Then comes the part of science nobody puts on a poster.
 
 I run the spectral breakdown six more times. Same answer. Jinzhou goes through the reference library looking for anything known that absorbs between twenty-two and twenty-three microns. It's a short list. Almost nothing alive has any reason to care about light at that wavelength.
 
-The list has one hit that matters. And it's not even an organism. It's a theoretical paper. Published about four years before we left. It asks, basically: if something evolved to eat Phengoclept, what would it have to look like?
+The list has one useful hit. And it's not even an organism. It's a theoretical paper. Published about four years before we left. It asks, basically: if something evolved to eat Phengoclept, what would it have to look like?
 
 Wait.
 
@@ -203,7 +205,7 @@ Because of the numbers. The collector skims. It gets a pinch. The first batch to
 
 "I need the probe."
 
-The protocol is very specific about where the probe has to go. The Asicell should be thickest a hundred to two hundred meters below the top of the cloud layer, in the first dense band of methane and ammonia under the haze. Below that, there's nothing for a Phengoclept-eater to eat. Above it, there's not enough of it to matter.
+The protocol is very specific about where the probe has to go. Which makes sense. Gas giants don't have a surface. They just get thicker and hotter the deeper you go, until the gas is basically a liquid and the pressure would crush the ship like a soda can. So "where" really means "how deep." The Asicell should be thickest a hundred to two hundred meters below the top of the cloud layer, in the first dense band of methane and ammonia under the haze. Below that, there's nothing for a Phengoclept-eater to eat. Above it, there's not enough of it to matter.
 
 It's also very specific about what getting there costs.
 
@@ -303,7 +305,7 @@ I open page four of the protocol.
 
 I read it.
 
-"Fudge," I tell page four. Quietly. With my whole chest.
+"Fudge," I tell page four. Softly. With my whole chest.
 
 I close page four. Page four can think about what it did.
 

@@ -61,7 +61,7 @@ Jinzhou has been quiet, which is normal. But it's his three-steps-ahead quiet, n
 
 "The math does not work," he says, finally. "Not with five people on our current supply projection. We need to know what is actually salvageable from this ship before we can say whether it is survivable."
 
-"That is what I was getting at," Marsh says, and something in her voice unclenches about a millimeter. "I didn't want to be the one who brought it up first. It felt presumptuous."
+"That is what I was getting at," Marsh says, and her ears come up about a millimeter. "I didn't want to be the one who brought it up first. It felt presumptuous."
 
 "It's not presumptuous," I say. "It's the actual question. You're allowed to ask the actual question."
 
@@ -98,7 +98,7 @@ Marsh watches. Jinzhou, beside me, says nothing at all. In this room, right now,
 ---
 
 
-"Okay," Petryn says, and something about how she says it, careful, unhurried even now, tells me before the actual numbers do that this isn't going to be the clean good news any of us were hoping for. "Here's what we got."
+"Okay," Petryn says, and the way she says it, careful, slow even now, tells me before the actual numbers do that this isn't going to be the clean good news any of us were hoping for. "Here's what we got."
 
 She reads it slow. Bad news doesn't land softer if you rush it. She knows that. I'm learning it.
 
@@ -136,7 +136,7 @@ Okay. Math. Out loud, because that's the only way I've ever done math.
 
 "Our food was packed for six people, ninety days awake. Four of those six aren't eating. So for two people, it stretches a long way. Two people, mostly asleep, eight years home, with room to spare." I hold up two fingers. Then I add three more. "Five people. That's two and a half times the mouths. The room to spare just got eaten. Add whatever's salvageable from your stores, and we're still cutting it a lot closer than comfortable."
 
-"How close," Marsh asks. Quiet. Precise. The first thing she's said since the terminal chimed, and it lands exactly on the question that actually matters.
+"How close," Marsh asks. Quiet. Precise. The first thing she's said since the terminal chimed, and it's the right question. It's always the right question with her.
 
 "I don't know yet," I say, honest. "I need real numbers, not estimates. I need to sit with ARACCSIM and run this properly before I tell anyone it's fine. If it's not fine, I'd rather know now than find out halfway through the dark."
 
@@ -166,7 +166,7 @@ So I tell it in order. It's the first time I've told the whole thing out loud, s
 
 "thats good news," Maslin says, cautiously, like he's already heard the tone of the next part.
 
-"It's great news. Then some of it got into our fuel."
+"It's great news! Then some of it got into our fuel."
 
 The cockpit goes very quiet.
 
@@ -188,7 +188,7 @@ She closes her eyes for a second. Just one. I'm beginning to understand that's h
 
 "Not yet. That's the problem."
 
-"thats the worst sentence ive ever heard," he says, with something almost like admiration. "and ive been livin in a cockpit for four months"
+"thats the worst sentence ive ever heard," he says, and he sounds almost impressed. "and ive been livin in a cockpit for four months"
 
 "There is a second worst sentence," Jinzhou says. "To leave, the engines have to restart. Warming them takes twenty-two hours. The burn home takes five months."
 
@@ -196,7 +196,7 @@ She closes her eyes for a second. Just one. I'm beginning to understand that's h
 
 "Wake up about fifty-one hours after the warming starts," I say. "Plus or minus six. In the one place on the ship where all the fuel goes past."
 
-Nobody says anything for a long moment. Petryn is the one who breaks it, slow and thoughtful, still half looking at her manifest.
+Nobody says anything for a bit. Petryn is the one who breaks it, slow and thoughtful, still half looking at her manifest.
 
 "So you got about two days of a five-month job, man."
 
@@ -228,7 +228,7 @@ Maslin looks at Jinzhou. "is he always like this"
 
 ---
 
-Petryn is still looking at the manifest, something thoughtful behind her eyes that hasn't resolved into words yet.
+Petryn is still looking at the manifest, chewing on something she hasn't said yet.
 
 "Six of you started this," she says, slow, working it out as she goes. "Two made it this far. Three of us started somethin else entire, and all three of us made it this far. Five of us total, now, tryin to get home on one workin ship." She shakes her head slightly, not in disagreement, more like she's marveling at the shape of it. "That's, like. That's a lot of loss to still end up with this many people standin in one room."
 
@@ -238,7 +238,7 @@ Petryn is still looking at the manifest, something thoughtful behind her eyes th
 
 Marsh has moved closer to the terminal, looking at the raw numbers herself now instead of just listening to Petryn's summary, cross-checking something I can't quite see from here.
 
-"Dr. Vasek," she says. "Ethyn." A small correction, deliberate, and I notice it, and I don't say anything about it, because some things you let people arrive at on their own time. "I'd like to help with the calculations. If that's alright. I understand ship's fuel and trajectory work reasonably well, and a second set of eyes on numbers this important seems prudent."
+"Dr. Vasek," she says. "Ethyn." A small correction, deliberate, and I notice it, and I don't say anything about it, because if I make a thing of it she'll stop. "I'd like to help with the calculations. If that's alright. I understand ship's fuel and trajectory work reasonably well, and a second set of eyes on numbers this important seems prudent."
 
 "That would be a huge help," I say, and I mean it. "I also owe you that long story about the freezer."
 
