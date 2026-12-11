@@ -64,7 +64,7 @@ Suit one passes everything. I log it, hang it back up, grab suit two.
 
 Suit two has a scuff on the left forearm. A little one. It's not in any of the pre-launch inspection records. So it happened in transport or assembly, and nobody wrote it down.
 
-Is it a problem? I look closer. It's paint, not material. Cosmetic. Not structural. Okay. I'll write it down myself.
+Is it a problem? I look closer. It's only paint. The material underneath is fine. Okay. I'll write it down myself.
 
 "ARACCSIM."
 
@@ -130,7 +130,7 @@ He's quiet for a second.
 
 From anybody else, that's a compliment. From Jinzhou, that's falling out of his chair. I'm writing down that I was there for it.
 
-"It is," I say. "It also means the collection window really matters. The probe has to sit down there long enough for the Asicell to find it in real numbers. Not just a couple."
+"It is," I say. "It also means the collection window is a big deal. The probe has to sit down there long enough for the Asicell to find it in real numbers. Not just a couple."
 
 "How long."
 
@@ -160,7 +160,7 @@ I know before I check the name inside the collar. I can't say how. The cut of it
 
 BEJORS, B. / LEAD SCIENTIST.
 
-I run the whole checklist on it. Every line. Seals through gloves, off the laminated card. She'd have wanted it done all the way, and she'd have complained the whole time. So I do it all the way, and I complain the whole time, quietly, to the suit.
+I run the whole checklist on it. Every line. Seals through gloves, off the laminated card. She'd have wanted it done all the way, and she'd have complained the whole time. So I do it all the way, and I complain the whole time, under my breath, to the suit.
 
 It passes.
 
@@ -176,7 +176,7 @@ I take my paw off the shoulder and go check suit five.
 
 By the time I get back to Lab A, the afternoon has gone somewhere without asking me. The lights are drifting toward amber, the hour before ARACCSIM dims everything for night.
 
-I pull up the approach simulation. It's thorough. I expected that. It's also quietly terrifying in a few places. I expected that too. I just hoped it would be less true once I saw the real numbers.
+I pull up the approach simulation. It's thorough. I expected that. It's also terrifying in a few places. I expected that too. I just hoped it would be less true once I saw the real numbers.
 
 Okay. Let's go through it like a person.
 
@@ -194,6 +194,8 @@ And the simulation says a cell misfires about once every ninety minutes. Not zer
 
 Okay. Next problem. The cable.
 
+Drag goes up with the square of your speed. Go twice as fast, get four times the drag. So the faster the probe drops, the harder the air grabs the cable, and the cable grabs us.
+
 ARACCSIM modeled the cable four different ways. In three of them, the drag on the cable is fine. We can afford it. In the fourth, we can't, and the ship starts losing altitude faster than the word "manageable" can keep up with.
 
 ARACCSIM named that one CONFIG 4. I'd have called it something with a lot more capital letters.
@@ -204,7 +206,7 @@ Then I close the simulation and go get dinner. Looking at it a third time won't 
 
 ---
 
-The food's better than week one. Not good. Better. Whatever the processor does to the later meals, they're less aggressively beige. I eat at the Lab A bench, because I always eat at the Lab A bench, and eating anywhere else now would feel weird. That's either comfort or a habit specific enough to worry a psychologist. I've decided not to find out which.
+The food's better than week one. It's still not good, just better. Whatever the processor does to the later meals, they're less aggressively beige. I eat at the Lab A bench, because I always eat at the Lab A bench, and eating anywhere else now would feel weird. That's either comfort or a habit specific enough to worry a psychologist. I've decided not to find out which.
 
 Jinzhou eats in the cockpit. I can hear his tray click down on the armrest from the hallway. He does that sometimes. He watches the readouts while he eats, the way some people read. He doesn't really sit still without something to look at.
 
@@ -222,15 +224,13 @@ When I finally close it, I don't go to the dorms.
 
 I go to the cockpit.
 
-Not to work. I told myself I'm not going to work, and for once I mean it. I sit in the left seat. It's been mine since day one.
+Not to work. I told myself I'm not going to work, and for once I mean it. I sit in the left seat. It's been mine since day twenty.
 
 Asimov-09D is on the main screen. It's always on the main screen. Brown and blue and huge. The blue shows up better now than when we first got here, because I've had three weeks to learn which filter shows what, and this one is the best for the methane bands.
 
-Tomorrow we go below the Stephfren line. Tomorrow the probe goes down on the cable. Jinzhou flies the approach from here. I run the probe from the payload bay. ARACCSIM runs everything else, like always. And we find out whether all these numbers add up to something we live through.
+Tomorrow we go below the Stephfren line. Tomorrow the probe goes down on the cable. ARACCSIM flies the approach. I sit right here, in case it hiccups. Jinzhou runs the cable from Lab C. Somebody in the other room. And we find out whether all these numbers add up to something we live through.
 
-I look at the planet for a long time.
-
-It doesn't look back. It's a planet. It just turns, slow and patient and enormous, the way it's been turning since long before anybody here had a word for anything.
+I look at the planet. It doesn't look back. It's a planet. It just turns, slow and enormous, like it's been doing for a few billion years before anybody had a word for anything.
 
 The Asicell are down there. A hundred to two hundred meters under the cloud tops, in the ammonia and the methane and the dark. Eating Phengoclept. Keeping a whole star alive, and not knowing a thing about it.
 

@@ -102,7 +102,7 @@ Not config four. Good! Love config two. Config two is my new favorite number.
 
 The Phengomotors are firing, but not to push. At this depth ARACCSIM runs them slow, just enough to brake. Each cell leaves the plate, flies a few meters out ahead of us, dumps everything, and burns. We're not really flying through the air. We're hiding behind a wall of little controlled bangs. Kalen said a Phengomotor is that same energy, asked politely. Down here it's asked politely and told to hurry up.
 
-I can't see any of it from the payload bay. Just a steady flicker on the thermal readout. Like a pulse.
+I can't see any of it from the payload bay. Just a flicker on the thermal readout, about twice a second. Like a pulse.
 
 "Cable out to sixty meters," ARACCSIM says. "Probe telemetry nominal."
 
@@ -200,7 +200,7 @@ The buzz in the floor has gone from a hum to something with opinions. Why? I gue
 
 At forty-three minutes, the hull makes a sound.
 
-Not a good sound. Not the steady buzz I've been listening to for forty minutes, which at least had a rhythm. This is sharp and short, somewhere behind the payload bay. My paws are on the manual controls before my brain has a vote.
+Not a good sound. Not the buzz I've been listening to for forty minutes, which at least had a rhythm. This is sharp and short, somewhere behind the payload bay. My paws are on the manual controls before my brain has a vote.
 
 "ARACCSIM," Jinzhou says, fast. "Hull."
 
@@ -336,7 +336,7 @@ Standing gets me a better view. That's the problem with a better view.
 
 The cloud tops are supposed to be below us. I watched them for forty minutes on three different screens. Copper-colored, flat, politely underneath. They are not underneath. There's a pale ceiling about a hundred meters over my head, lit from below by our own fireworks, and I'm standing under it like a guest inside somebody's lamp.
 
-Okay. Deduction. The clouds are above us. We used to be above the clouds. So we've been sinking. Steadily, for a while, in a ship that was supposed to be holding. And nobody said anything. So nobody knew. Jinzhou would have said.
+Okay. Deduction. The clouds are above us. We used to be above the clouds. So we've been sinking. Slowly, for a while, in a ship that was supposed to be holding. And nobody said anything. So nobody knew. Jinzhou would have said.
 
 "Jinzhou. What's our altitude?"
 
@@ -408,7 +408,7 @@ They're thermal covers. Sheets of metal the size of doors, bolted flat over the 
 
 "Jinz- Jinzhou. The tank covers. They're coming off. All of them. 2-E is, 2-E is bare."
 
-"Understood." His voice has changed. Still level. But level the way a table is level when somebody's standing on it. "Ethyn. Come in. Now."
+"Understood." His voice has changed. Still level, but tight, like a cable under load. "Ethyn. Come in. Now."
 
 "Coming."
 

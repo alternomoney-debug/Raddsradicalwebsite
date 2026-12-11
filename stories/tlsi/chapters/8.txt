@@ -2,6 +2,12 @@
 
 The sample is still under the microscope where I left it last night. So day twelve picks up exactly where day eleven quit. No commute. That's the one perk of living in your lab.
 
+Also, my screen is in English this morning.
+
+Every label. The menus. The little warnings. The button I've been pressing for a week on faith turns out to say CALIBRATE, which is a relief, because I'd been treating it like it might say something worse. Nobody's explained it. Jinzhou's been very busy not looking at me since breakfast.
+
+I'm going to let him have that for now. I'm going to bring it up at exactly the wrong moment, later, when he least expects it, and thank him so much he has to leave the room.
+
 "Confirmed mass," I say, mostly to hear it out loud. "Point zero two one two seven six five nine four four six eight zero eight five one zero six three eight two nine seven eight seven two nanograms."
 
 Jinzhou doesn't look up from his screen. "That is a lot of decimal places for something that small."
@@ -14,7 +20,7 @@ Jinzhou doesn't look up from his screen. "That is a lot of decimal places for so
 
 "Did it?"
 
-"Yes! Which is somehow the most annoying part. It's one cell. I can't even see it without four hundred times magnification. And somebody cared enough to measure it to twenty-eight decimal places, and I trust that number more than I trust my own name."
+"Yes! Which is somehow the most annoying part. It's one cell. I can't even see it without four hundred times magnification. And somebody cared enough to measure it to twenty-six decimal places, and I trust that number more than I trust my own name."
 
 He thinks about it. "You could round it."
 
@@ -48,7 +54,11 @@ A cell I can't even see!
 
 Cool beans.
 
-Okay, what's nineteen hundred joules in normal-person terms? It's enough to take a cup of water most of the way to boiling. So every one of these specks could make you a cup of tea. And there are billions of them out there in the line.
+Okay, what's nineteen hundred joules in normal-person terms? Let's say a cup of tea. A cup is about two hundred and fifty grams of water. Heating one gram of water by one degree takes about four point two joules. So nineteen hundred joules heats the whole cup by... about two degrees.
+
+Oh. That's less impressive.
+
+No, wait, that's ONE cell! To take that cup from room temperature to boiling you need about eighty-four thousand joules. Divide by nineteen hundred. Forty-four cells. Forty-four specks you can't see without a microscope, and you've got tea. And there are billions of them out there in the line.
 
 That's why the old notes call a full cell "saturated." I'd bet anything that was Bejors' word. It's exactly the dry, slightly annoyed word she'd push for in a meeting full of people who wanted something flashier.
 
@@ -72,7 +82,7 @@ I don't know yet. That's the whole reason we're here.
 
 ---
 
-"Say the light thing again," Jinzhou says. He's got his paper notepad out, drawing something in the margin. A graph, maybe. Or just him thinking with his paws.
+"Say the light thing again," Jinzhou says. He's got his paper notepad out, drawing in the margin. A graph, maybe. Or just him thinking with his paws.
 
 "The Y'shari frequency?"
 
@@ -102,19 +112,19 @@ He doesn't argue. From Jinzhou, that's basically a trophy.
 
 Here's the part that gets me every time I think about it too hard.
 
-The thing we flew six point four light-years to study is also bolted to the back of our ship. Right now. Dying by the gram so we can move.
+The thing we flew six point four light-years to study is also bolted to the back of our ship. Right now. Getting lied to by the gram so we can move.
 
-Jinzhou explains the engines better than I can. During the week-one diagnostic he took a motor housing apart and put it back together without the manual. That's either really reassuring or really concerning, depending on the day.
+I've seen a Phengomotor work before. I remember a steel cube melting into a puddle in a test chamber. I don't remember much else about that day. Jinzhou explains the engines better than I can anyway. During the week-one diagnostic he took a motor housing apart and put it back together without the manual. That's either really reassuring or really concerning, depending on the day.
 
-"Three phases," he says, counting on his fingers. "One. Low light at the frequency. Live Phengoclept are drawn to the drive plate. They coat one face. Two. The plate turns out to open space. A strong pulse at the same frequency. The cells do what they do when they are full and get that signal. They dump everything, all at once, all one direction, because the plate is angled. That push moves the ship."
+"Three phases," he says, counting on his fingers. "One. Low light at the frequency. To a full cell, that looks like a breeding planet. They are drawn to the drive plate. They coat one face. Two. The plate turns out to open space. A strong pulse at the same frequency. To them, that is the planet saying go now. So they go. All of them, off the plate, all one direction. Every one pushes the plate the other way. That push moves the ship."
 
 "And three?"
 
-"Plate turns back in. The cells are dead by then. Nothing survives dumping that much. Scrape them off. Plate goes back out for a new coat."
+"Plate turns back in. Scrape off the ones that did not go. Plate goes back out for a new coat."
 
-I think about that for a second.
+I think about that for a second. The ones that went keep flying toward a planet that isn't there, out into the dark, until they run out of everything.
 
-"So the engine works," I say, "because we're killing the thing we came all this way to understand. A little at a time. On a schedule."
+"So the engine works," I say, "because we're lying to the thing we came all this way to understand. A few billion at a time. On a schedule."
 
 "Yes."
 
@@ -150,7 +160,7 @@ He waits. He knows I'm not actually asking him.
 
 "Or they do not come back."
 
-"Or they don't come back! If they fly off to breed, wherever the local Aluk' is, and something gets them before the return trip, you'd see exactly this. Steady in. Steady out. Flat line."
+"Or they don't come back! If they fly off to breed, wherever the local Aluk' is, and something gets them before the return trip, you'd see exactly this. Same in. Same out. Flat line."
 
 "A predator," Jinzhou says.
 
@@ -214,13 +224,13 @@ No. That's not bad luck. That's not "known risk factors." Things that rare don't
 
 "Even a bad one. I just wanted one."
 
-He doesn't say anything. That's an answer too. Jinzhou doesn't make a thing smaller than it is just to make the room feel better.
+He doesn't say anything. He's not going to pretend it adds up just so I feel better. I appreciate that. A little. Mostly I wish it added up.
 
 We close the file. Neither of us deletes it.
 
 ---
 
-Ship's night. I'm still in the lab. The slide's still under the scope, and twenty-eight decimal places of mass are sitting on the readout like they're daring me to argue.
+Ship's night. I'm still in the lab. The slide's still under the scope, and twenty-six decimal places of mass are sitting on the readout like they're daring me to argue.
 
 "ARACCSIM."
 

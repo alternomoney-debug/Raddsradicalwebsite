@@ -5,7 +5,7 @@ First thing I do, on day two, is settle the heavy-floor question for good. I cli
 
 Average fall time: about forty-seven hundredths of a second. On Wask-ki, from six feet, it'd be closer to sixty-one. Square the ratio, and the ship is pushing us along at about one point seven G.
 
-One point seven. That's not "a little heavy." That's like carrying a second, smaller me around on my back all day. No wonder I fell out of bed.
+One point seven! That's not "a little heavy." If I weigh, say, sixty kilos at home, I weigh a hundred and two in here. That's like carrying a second, smaller me around on my back all day. No wonder I fell out of bed.
 
 My back has been telling me this for a week. It's nice to have numbers to back it up. (My back is not comforted by the numbers.)
 
@@ -21,11 +21,13 @@ Jinzhou looks at me.
 
 "What?" I say.
 
-"You... thank it."
+"*Terima kasih?*" He points at the ceiling, then at me, eyebrows up. "*Ke komputer?*"
+
+Komputer. Got that one. He's asking why I'm thanking the computer.
 
 "It told us something useful."
 
-"It tells. Thank, no thank. Same."
+He shrugs, flips one paw over, then the other. Thank it, don't thank it. Same either way.
 
 "Well, I'm going to keep doing it." I turn back to the screen. "Thank you, ARACCSIM."
 
@@ -37,21 +39,23 @@ Asimov-09D fills the bottom half of the main screen. Brown, and, uh, blue?
 
 Okay. I'll think about that later.
 
-It's also enormous. I stare at it for a while.
+It's also enormous. Even from orbit it doesn't fit on the screen. I stare at it for a while.
+
+Blue, though. Why blue? On a gas giant, blue usually means methane up high, soaking up the red end of the light and bouncing back the blue. So maybe methane. Or maybe something else is eating the red. Huh. That's a fun thought. I file it.
 
 "That's it," I say.
 
-"Yes," Jinzhou says.
+"*Ya,*" Jinzhou says.
 
 "That's the reason we came six point four light-years?"
 
-"Maybe."
+"*Mungkin.*" He tilts a paw back and forth. Same word as day one. Maybe, or maybe not.
 
 "It's really blue. It looks like our blue gas giant at home, but somebody turned the saturation up."
 
-"Very blue," he agrees. Two words, and he sounds like he enjoyed both of them.
+"*Biru sekali,*" he agrees. Two words. I don't need either of them translated, and he sounds like he enjoyed both of them.
 
-I pull up everything ARACCSIM has on it. Atmospheric composition. Density readings. Temperatures, day side and night side. A lot of numbers. They're interesting, the way numbers are when you can't do anything with them yet. I'll need them later. Later-me can deal with them. Later-me is going to be annoyed.
+I pull up everything ARACCSIM has on it. Atmospheric composition. Density readings. Temperatures, day side and night side. A lot of numbers. They're interesting, in the annoying way numbers are when you can't do anything with them yet. I'll need them later. Later-me can deal with them. Later-me is going to be annoyed.
 
 "ARACCSIM," I say. "How long can we hold this orbit before it starts costing us fuel?"
 
@@ -71,13 +75,15 @@ I take it back. He doesn't comment. I think that might be the longest conversati
 
 Eventually there's nothing useful left to do in the cockpit, which means the only thing left is the thing neither of us has said out loud yet.
 
-"Dormitory," Jinzhou says. "We check."
+"*Ruang tidur,*" Jinzhou says, and points down the ladder. *Tidur* is sleep. I have that one. "*Kita cek.*"
+
+Check. That one's mine with the spelling fixed again.
 
 "Yep," I say.
 
 Neither of us moves.
 
-"Now," he says.
+"*Sekarang,*" he says. Now. I got that one off the sun.
 
 "Agreed," I say.
 
@@ -87,23 +93,25 @@ We go.
 
 The medbay is the same as we left it. White. Clean. Six beds, three on each wall, four of them still occupied. The arms hang still from the ceiling. Nothing in here has changed, and nothing was going to, because nothing in here was going to do the changing.
 
-I knew that. Some part of me has known since I woke up and didn't look too hard at the other beds. There's a kind of knowing that lives under the part of your brain that admits things, and it's been sitting there all week, being patient with me.
+I knew that. Some part of me has known since I woke up. I put a paw on a cool bed frame and came up with a really good explanation about comas, and then I didn't check for a pulse. I knew how to. I didn't.
 
-Jinzhou goes to row one first. Methodical. There are little analog gauges on the pilot's bed, set into the frame. Small dials, the kind you only notice if you're looking for them. Vital-sign indicators. He looks at them for a long moment.
+Jinzhou goes to row one first. Methodical. There are little analog gauges on the pilot's bed, set into the frame. Small dials, the kind you only notice if you're looking for them. Vital-sign indicators. He reads them. Then he reads them again.
 
 Then the middle bed. Then the bottom.
 
 He comes back to where I'm standing and doesn't say anything for a while.
 
-"How long?" I ask.
+"How long?" I ask. I tap my wrist, where a watch would be.
 
-"No time. Only..." He hunts for the word. "Status."
+He taps the dial and shakes his head. Then he holds his paw flat and still. The dials don't do how long. They only do whether.
 
-"And the status?"
+"And?"
 
 He looks at the floor. Not for long. Then back up.
 
-"Same," he says. "All three."
+"*Sama,*" he says. He holds up three fingers. "*Semua.*"
+
+*Sama*, like *sama-sama*. Same. All three.
 
 I go to row two. Lead scientist, middle bed. The bed I've walked past four times this week without stopping. I look at the dials. I read them the way I read my food tube on day one, slower than I need to, like reading carefully might change what they say.
 
@@ -129,13 +137,13 @@ The number lands in my chest and stays there.
 
 "Crew member Aria. Feline Serval. Medical Officer. Vital signs absent. Estimated duration: eight hundred and ninety days."
 
-"Crew member Nelson. Canine. Mechanical Engineer. Vital signs absent. Estimated duration: eight hundred and ninety-three days."
+"Crew member Nelson. Canis Lupus. Mechanical Engineer. Vital signs absent. Estimated duration: eight hundred and ninety-three days."
 
 "Crew member Bejors. Canis Vulpes. Lead Scientist. Vital signs absent. Estimated duration: eight hundred and eighty-eight days."
 
 Eight hundred and eighty-eight days. Almost two and a half years.
 
-I do the math because I can't not. They all died within five days of each other. All four. That's not four separate bad lucks. Four people don't just happen to die in the same week. Something happened, and it happened to all of them at once, and it skipped two beds.
+I do the math because I can't not. Eight eighty-eight to eight ninety-three. They all died within five days of each other. All four. That's not four separate bad lucks. Four people don't just happen to die in the same week. Something happened, and it happened to all of them at once, and it skipped two beds.
 
 It skipped mine. It skipped his.
 
@@ -155,7 +163,7 @@ He's looking at the floor again. His shoulders are very still. I don't say anyth
 
 We go to the lockers first. Not because we need to. Because we need a minute, and the lockers are a place to go.
 
-The other four are down here too, in between ours. VASEK. KENZO. BEJORS. EL'KIAN. ARIA. NELSON. Same stencil, same font. I stand in the passage looking at them. There's something deeply wrong about standing next to a dead person's things when they're still folded and latched and waiting.
+The other four are down here too, in between ours. VASEK. KENZO. BEJORS. EL'KIAN. ARIA. NELSON. Same stencil, same font. I stand in the passage looking at them. Their stuff is all still folded and latched, like they're coming back for it. I really wish it wasn't.
 
 I open El'kian's first.
 
@@ -175,9 +183,9 @@ I close the locker carefully.
 
 Aria's next. More photos. A small handmade card tucked under a folded cardigan, kid's handwriting on the front. DR MAMA, in uneven block letters, with a drawing of what might be a stethoscope or might be a snake.
 
-I don't open the card. Some things aren't mine to open.
+I don't open the card. That one's not mine.
 
-Nelson's locker has one photo. Him and Jinzhou somewhere that looks like a bar, both mid-conversation, neither of them looking at the camera, in the easy way of two people who've been in the same room so often they've stopped performing. And a small square of paper with numbers on it, tallied in two columns. His initials and somebody else's at the top. A total circled at the bottom.
+Nelson's locker has one photo. Him and Jinzhou somewhere that looks like a bar, both mid-conversation, neither of them looking at the camera. They look like two guys who've had the same argument fifty times and enjoyed all fifty. And a small square of paper with numbers on it, tallied in two columns. His initials and somebody else's at the top. A total circled at the bottom.
 
 Sixty marks. The other initials are mine.
 
@@ -187,19 +195,19 @@ Bejors.
 
 Her photos take up most of the locker. More than anybody else's. Bejors and me at what looks like a conference, both of us in formal wear I don't remember owning, her mid-sentence and me with the face of somebody barely keeping up. Bejors at a whiteboard, pointing at something, and me in the corner of the frame taking notes. Bejors laughing at something I apparently said, that helpless kind of laugh that happens before you've decided to laugh. Head back. Eyes closed.
 
-And one more. Just the two of us. A roof somewhere, a city I don't recognize below, late light, the kind that makes everything look like it means something. She's looking at the camera. I'm looking at her.
+And one more. Just the two of us. A roof somewhere, a city I don't recognize below, late orange light. She's looking at the camera. I'm looking at her.
 
-You don't know a photo like that's being taken until you see it.
+I didn't know that one was being taken. I can tell. Nobody makes that face on purpose.
 
 My chest does something complicated. I don't have a name for it. I don't especially want one.
 
 I put the photo back with the others. I close the locker.
 
-"Ready," Jinzhou says behind me. He's been there long enough that I don't know when he arrived.
+"*Siap,*" Jinzhou says behind me. He's been there long enough that I don't know when he arrived.
 
 "Yeah," I say. "Let me grab El'kian's photos."
 
-"You keep?"
+"*Kamu simpan?*" He mimes putting something in a pocket.
 
 "Somebody should."
 
@@ -213,7 +221,7 @@ We do it together. One at a time.
 
 The airlock is off the corridor above the lab. A small staging area before the outer door, sealed and plain. Built for exactly this, even if nobody likes to think about that while they're designing it. ARACCSIM cycles the pressure for each one without being asked.
 
-El'kian first. He's heavier than I expected. One point seven G heavier. That's not something I was ready to think about. We carry him carefully anyway, the kind of careful that doesn't have a practical reason anymore but still matters. We lay him in the airlock with his paws folded and his coat on.
+El'kian first. He's heavier than I expected. One point seven G heavier. He's the biggest of us, and in here he weighs what two of me would at home. That's not something I was ready to think about. We carry him carefully anyway. It doesn't help him. It helps us. We lay him in the airlock with his paws folded and his coat on.
 
 "ARACCSIM," I say. "Crew member El'kian. Canis Lupus. Pilot. Status confirmed."
 
@@ -239,11 +247,11 @@ Aria is lighter. We carry her the same way. Paws folded. Her cardigan on, the on
 
 "Crew member Aria," ARACCSIM says. "Feline Serval. Medical Officer. Vital signs absent. Duration: eight hundred and ninety days. Ejection ready on your mark."
 
-I look at her for a long time. She looks like she's sleeping. Everybody does. That's the cruelest part. The body keeps looking like itself even after it isn't.
+I look at her. She looks like she's sleeping. They all do. I keep waiting for one of them to twitch an ear.
 
 "Aria," I say. "You were a great friend. I remember a few things. Small ones. They keep coming and going. You were funny. You never had to announce it. It snuck up on you while you were thinking about something else. The list says you were a doctor, and that's true. But you were also just somebody I was glad to be in a room with." A breath. "I'm sorry I don't remember more. I'm working on it."
 
-Behind me, there's a small, very controlled sound. Someone breathing carefully. The kind of breathing you do when you've decided not to make any noise.
+Behind me, there's a small, very controlled sound. Jinzhou, breathing in through his nose, slow, on purpose, so he doesn't make any other noise.
 
 I don't turn around.
 
@@ -293,19 +301,63 @@ Jinzhou didn't say anything at any of them. I didn't expect him to. But somewher
 
 ---
 
-We clean up, because there's nothing else to do with our paws and we need something to do with them.
+We clean up, because we need something to do with our paws.
 
-The beds get stripped. The arms handle most of it, folding sheets into the laundry unit with the same energy they had when they were pulling tubes out of me. We wipe down the frames. We don't talk much. At some point I'm sitting on the floor in the middle of the room holding a cleaning cloth with nothing left to clean, and I just sit there. Jinzhou comes and sits across from me. We stay like that for a few minutes. It doesn't have to be anything.
+The beds get stripped. The arms handle most of it, folding sheets into the laundry unit with the same energy they had when they were pulling tubes out of me. We wipe down the frames. We don't talk much. At some point I'm sitting on the floor in the middle of the room holding a cleaning cloth with nothing left to clean, and I just sit there. Jinzhou comes and sits across from me. We stay like that for a few minutes. Neither of us says anything. Neither of us has to.
 
-Then I get up. He gets up. We go back to the cockpit.
+Then I get up. He goes back to the cockpit. I don't, not yet. I walk the other way, past the galley, because I can't sit in a chair right now and look at numbers.
+
+Behind the galley there's a door I haven't opened. It says CREW WELLNESS. It's a small room, barely big enough for a bench, and three of its walls are one long screen. When I sit down, it wakes up.
+
+It's a city.
+
+Oh, that's nice. That's a really nice screen. Somebody figured out that people stuck in a can for years go a little crazy without a horizon, so they built one. I bet there's a study. I bet I've read the study.
+
+Night, from up high, from somebody's balcony. Streetlights in long orange rows. A train going over a bridge, every window lit. Apartment towers with maybe a third of their lights on, the way buildings look at ten at night when everybody's home and half of them are pretending to be asleep. Somebody's balcony has a string of little bulbs on it. I can't name the city. Could be any of them. It's footage from before, I can tell by how bright the streetlights are. Nobody runs them that bright anymore.
+
+I sit there and count lit windows, because counting is what I do when I don't know what else to do. I get to a hundred and forty on one tower before I lose my place.
+
+Then a shape moves at the edge of my eye, on the side wall, and I turn my head.
+
+It's a street. Down at ground level now, the same city, a sidewalk wet from rain. There's someone walking up it, toward the camera. Toward me. A fox. Red. Coat zipped to the chin, a scarf, a paper bag of groceries in one arm, way too full, like he didn't plan to buy that many. He walks like he's been on his feet all day and he's almost done.
+
+He comes up to a door. An apartment building, a small one, four floors, the kind with buzzers. He shifts the bag to the other arm. He pushes his glasses up his nose with one knuckle.
+
+Oh.
+
+He's older. Fifteen years, maybe? There's grey coming in around his muzzle, and he's heavier in the face, like somebody's been feeding him properly for years. He's in normal clothes. Jeans. Boots. Nothing with a mission patch on it. Nothing that says LONG SHOT INITIATIVE anywhere on it at all.
+
+He finds his keys without looking. He's done it a thousand times.
+
+He's going home.
+
+I turn back to the big wall.
+
+It's snowing.
+
+The city's still there, same towers, same train, same little string of balcony lights. But there's snow coming down over all of it now, slow and thick, the big soft kind that doesn't fall so much as decide to land. It's on the rails. It's on the balconies. It's piling up on the window ledges in little white lines. It was clear a second ago. I'm almost sure it was clear a second ago.
+
+An alarm goes off. Not the chime. A real one, flat and loud, and a light over the door starts flashing amber across the snow.
+
+"Orbit Asimov-09D nearing half complete. Prepare for engine shutdown."
+
+"What happens when the engines shut down?" I ask the ceiling.
+
+The ceiling doesn't say.
+
+I look back at the side wall. It's a forest. Trees dripping after rain. No street. No door. No fox with groceries.
+
+I sit there for one more second anyway, in case he comes back.
+
+Then I run for the cockpit. I grab a box of fruit bars off the galley counter on the way, because if something is about to happen to the floor I'd like to be holding a snack when it does.
 
 ---
 
 The cockpit is the same as always. Screens. Readouts. Asimov-09D taking up the bottom half of the main display, patient and enormous and completely uninterested in the last two hours.
 
-I take the left seat. Jinzhou takes the right.
+I take the right seat. Jinzhou takes the left.
 
-I don't buckle in. The engines have been leaning on me for a week, one steady heavy paw between the shoulder blades, and somewhere in there I stopped thinking of the harness as the thing holding me down. The straps hang off either side of the seat. A half-open box of smuggled fruit bars sits on my knee, because I'm an optimist.
+I don't buckle in. The engines have been leaning on me for a week, and somewhere in there I stopped thinking of the harness as the thing holding me down. The engines were holding me down. The harness was just decoration. The straps hang off either side of the seat. A half-open box of smuggled fruit bars sits on my knee, because I'm an optimist.
 
 The console chimes. Two soft notes, like an elevator. On this ship that has never once meant anything good.
 
@@ -319,7 +371,7 @@ The number comes from somewhere else. It's brighter than the rest of the sentenc
 
 "Shutdown? Why are we shutting down? Who decided that?" I look at Jinzhou. "Did you decide that?"
 
-"Harness," Jinzhou says. He's buckled. Of course he is.
+"*Sabuk!*" Jinzhou says, and slaps the buckle on his chest. He's buckled. Of course he is.
 
 "Eight."
 
@@ -331,7 +383,7 @@ The number comes from somewhere else. It's brighter than the rest of the sentenc
 
 "Six."
 
-"Harness," Jinzhou says again, in the exact same voice.
+"*Sabuk,*" Jinzhou says again, in the exact same voice, slapping the exact same buckle.
 
 "What happens at zero? Is zero bad? Somebody tell me if zero is bad."
 
@@ -351,11 +403,11 @@ It isn't a word. It isn't even a good scream. It's a long, high, wobbly noise th
 
 "Fudge! Fudge, fudge, fudging, what the fudging fudge is HAPPENING-"
 
-My foot catches the box. I kick, and it sails across the cockpit, bounces off the console, off the ceiling, and starts a slow tumble toward the right seat. I spin the other way. Equal and opposite reaction. I knew that in theory. I'm now learning it with my spine.
+My foot catches the box. I kick, and it sails across the cockpit, bounces off the console, off the ceiling, and starts a slow tumble toward the left seat. I spin the other way. Equal and opposite reaction. I knew that in theory. I'm now learning it with my spine.
 
 "Down! Where's down? Somebody put down back!"
 
-"ARACCSIM," I say, on my second lap of the ceiling. "Gravity. Bring it back."
+"ARACCSIM," I say, on my second lap of the ceiling. "Gravity. Bring it back. Please. Thank you."
 
 "Gravity is not a ship system, Dr. Vasek."
 
@@ -363,25 +415,27 @@ My foot catches the box. I kick, and it sails across the cockpit, bounces off th
 
 For the record, I have written a study guide chapter on zero G. It was a short chapter. I'm now aware of several things it left out.
 
-Jinzhou doesn't move. A fruit bar drifts past his face. Without looking, he plucks it out of the air and holds it out in my general direction.
+Jinzhou is completely still, buckled in, both paws on his armrests. A fruit bar drifts past his face. Without looking, he plucks it out of the air and holds it out in my general direction.
 
-"Yours," he says.
+"*Punyamu,*" he says.
 
 "Why." I'm upside down. "Why is nothing happening to you?"
 
-"I buckle."
+He doesn't get the words. He gets the flailing. He taps his buckle, twice, slowly, like he's explaining a door to a guy who keeps walking into it. "*Sabuk.*"
+
+Sabuk. Harness. The thing he said at nine, and again at six, while I was asking about feelings.
 
 I get a paw on the headrest, haul myself around, and fold myself back into the seat. It takes three tries to click the harness shut.
 
 "Not a word," I say.
 
-"Yours," he says again.
+"*Punyamu,*" he says again.
 
 "It sounds like you are having an argument," ARACCSIM says. Every word is clear. None of them sounds like it's met the others.
 
-"We are not," Jinzhou says.
+"We're not," I say. Jinzhou didn't understand a word of what it said. He shakes his head at the ceiling anyway, at the same time as me. "*Tidak.*"
 
-"We're not," I say, at the same time, which doesn't help our case.
+Which doesn't help our case.
 
 I take a breath. I'm buckled. The fruit bars are drifting around the cockpit like a slow, delicious asteroid belt. I'll collect them later.
 
@@ -393,7 +447,7 @@ A pause.
 
 Centrifuge. That's it. Of course. You can't get weight for free in space, but you can fake it. Spin something, and everything inside wants to fly outward in a straight line. The outer wall keeps getting in the way. The wall pushes back on your feet, and your feet can't tell the difference between that and a planet.
 
-I look at Jinzhou. He's already looking at a section of the console I hadn't noticed, tucked below the main screen on the left. Two keyed switches, recessed into the panel, with a big red-handled lever between them, folded up and locked. Off to the side, a small plate, never fixed, never taped over, reads BAHAYA. I don't need that one translated. Some words carry their meaning on their own, whatever the alphabet.
+I look at Jinzhou. He's already looking at a section of the console I hadn't noticed, tucked below the main screen on the left. Two keyed switches, recessed into the panel, with a big red-handled lever between them, folded up and locked. Off to the side, a small plate, never fixed, never taped over, reads BAHAYA. I don't need that one translated. It's on a red plate, next to a lever, and the lever has a lock on it. That's danger in every language.
 
 There's a label above the lever. CENTRIFUGE. Below it, smaller: DUAL KEY REQUIRED. OVERRIDE KEYS AVAILABLE IN LAB.
 
@@ -407,19 +461,17 @@ I open my armrest. There's one in mine too.
 
 We look at each other.
 
-"You found yours on day one, didn't you," I say.
+"You found yours on day one, didn't you," I say. I hold up one finger. Day one.
 
-"Yes."
+"*Ya.*"
 
 "You didn't say anything."
 
-"I wait. For you. To find."
+He points at me, then at my armrest, then folds his arms and leans back in his seat. "*Saya tunggu.*" He waited. For me to find it.
 
 "That's-"
 
-"Efficient," he says, and that's the end of that. That's how he ends most conversations. He says something correct and leaves you nowhere to go.
-
-The engineering words came back to him first. Efficient. Pressure. Harness. He had all of those by day three. Sorry took him until day five.
+"*Efisien,*" he says, and that's the end of that. That's how he ends most conversations. He says something correct and leaves you nowhere to go. It's one of maybe ten words we both have for sure, and he uses it like a door closing.
 
 We put the keys in at the same time. The locks sit at the same angle, the same distance apart, clearly built for exactly this. I look at Jinzhou. He nods.
 
@@ -437,7 +489,9 @@ The lights change first. A slow wash of red bleeding into the white overhead pan
 
 "Centrifuge system now active," ARACCSIM says. "Please secure yourselves or relocate to a stable position. Gravity will reach one standard Wask-ki G in approximately five minutes."
 
-Five minutes to spin up. Slow and gentle. Spin a room too fast and anyone who turns their head gets dizzy and throws up. Spin it slow, you need a long arm. I wonder how long ours is. I'll ask later.
+Five minutes to spin up. Slow and gentle. And they have to keep it slow even after that. Spin a room too fast and your inner ear gets confused every time you turn your head, and you throw up. People start feeling it somewhere around four turns a minute. The trick is, the slower you spin, the longer the arm has to be to get the same push. One G at four turns a minute needs something like a fifty-six meter arm. (Acceleration is the spin rate squared times the radius. I'm doing it in my head. I'm pretty sure it's fifty-six.)
+
+How long is ours? I'll ask later.
 
 I unclip from my harness and leave Jinzhou buckled in his.
 
@@ -449,7 +503,7 @@ Down into the lab.
 
 ---
 
-Nothing's happening yet when I get there. Everything is where it was. Microscope strapped to its mount. Autoclave. Sample fridge on its gimbal. The whiteboard with Bejors' handwriting on it, Y'SHARI-LINE AND PHENGOCLEPT RECAP, underlined twice, still sideways to the way a whiteboard should ever be.
+Nothing's happening yet when I get there. Everything is where it was. Microscope strapped to its mount. Autoclave. Sample fridge on its gimbal. The whiteboard with Bejors' handwriting on it, Y'SHARI-LINE AND PHENGOCLEPT RECAP, underlined twice, still sideways.
 
 Then I feel it.
 
@@ -459,7 +513,7 @@ I grab the edge of the nearest mount.
 
 The ship moves. Not fast. Slowly, with enormous purpose, like something very big that was built to do exactly this. I feel it in my feet first, then my legs. A gentle, continuous turn, the whole shaft tilting a degree at a time. The equipment that was above me starts becoming equipment beside me. A stylus that was wedged against a bolt rolls free, drops, slow, slower than it should, finds the new down, and stays there.
 
-Oh, that's why the lab's a shaft. That's why everything's on gimbals and straps and the whiteboard's mounted sideways. They built it to work both ways. Pointed along the ship when the engines are pushing, and swung out sideways when it's spinning. The whole room was designed to fall over on purpose.
+Oh! That's why the lab's a shaft. That's why everything's on gimbals and straps and the whiteboard's mounted sideways. They built it to work both ways. Pointed along the ship when the engines are pushing, and swung out sideways when it's spinning. The whole room was designed to fall over on purpose.
 
 Whoever designed this ship, I'd like to buy them a coffee. And then ask them some questions.
 
@@ -495,7 +549,7 @@ I look at him.
 
 He looks back.
 
-"We have work," he says.
+"*Ada kerja,*" he says. *Kerja*. Work. Big job.
 
 "We do," I say. "One more second of floor first."
 
