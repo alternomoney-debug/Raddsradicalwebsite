@@ -6,6 +6,7 @@
     { n: 2, title: "The label reader" },
     { n: 3, title: "Not yet", soon: true },              <- shows as "coming soon"
     { n: 4, title: "Read it on AO3", href: "https://..." }   <- optional: link somewhere else instead
+    { n: 28, title: "Epilogue", label: "Epilogue" }       <- optional: label shows instead of "Chapter 28"
 
   Rules: every line ends with a comma. Titles go inside straight quotes.
   The text for chapter 1 goes in the file  stories/tlsi/chapters/1.txt  (chapter 2 in 2.txt, and so on).
@@ -38,4 +39,5 @@ window.TLSI_CHAPTERS = [
   { n: 25, title: "Sixty Marks" },
   { n: 26, title: "One Point One" },
   { n: 27, title: "Have Hope for the Long Shot" },
+  { n: 28, title: "Epilogue", label: "Epilogue" },
 ];

@@ -69,6 +69,7 @@ footer{padding:24px clamp(16px,3vw,48px) 34px;color:var(--mute);font-size:14px;d
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};
+function nm(c){return c.label?(c.label===c.title?c.label:c.label+': '+c.title):'Chapter '+c.n+': '+c.title}
 var ALL=(window.TLSI_CHAPTERS||[]).slice().sort(function(a,b){return a.n-b.n}), READY=ALL.filter(function(c){return !c.soon&&!c.href});
 var cur=parseInt(new URLSearchParams(location.search).get('c'),10);
 var KEY='rad-read:tlsi';
@@ -91,14 +92,14 @@ function main(){
 if(!READY.length){$('ct').textContent='No chapters yet';$('text').innerHTML='<p class="msg">The first chapter goes up when it\u2019s ready. <a href="../">Back to the book</a>.</p>';$('prev').hidden=$('next').hidden=true;$('jump').hidden=true;$('shell').classList.add('solo');return}
 if(!READY.some(function(c){return c.n===cur}))cur=READY[0].n;
 var i=READY.map(function(c){return c.n}).indexOf(cur),ch=READY[i];
-document.title='Chapter '+ch.n+': '+ch.title+' (Rad)';$('ct').textContent='Chapter '+ch.n+': '+ch.title;
-READY.forEach(function(c){var o=document.createElement('option');o.value=c.n;o.textContent='Chapter '+c.n+': '+c.title;if(c.n===cur)o.selected=true;$('jump').appendChild(o)});
+document.title=nm(ch)+' (Rad)';$('ct').textContent=nm(ch);
+READY.forEach(function(c){var o=document.createElement('option');o.value=c.n;o.textContent=nm(c);if(c.n===cur)o.selected=true;$('jump').appendChild(o)});
 $('jump').onchange=function(){go(this.value)};
 var p=READY[i-1],n=READY[i+1];
-$('where').textContent='Chapter '+ch.n+' of '+ALL.length;
+$('where').textContent=(ch.label||('Chapter '+ch.n+' of '+ALL.filter(function(x){return !x.label}).length));
 ALL.forEach(function(c){var li=document.createElement('li'),a;
  if(c.soon){a=document.createElement('span');a.title='Coming soon'}else{a=document.createElement('a');a.href=c.href||('?c='+c.n);if(c.href){a.target='_blank';a.rel='noopener'}if(c.n===cur)a.className='cur'}
- var nn=document.createElement('span');nn.className='n';nn.textContent=c.n;nn.style.opacity=1;nn.style.padding=0;nn.style.display='block';
+ var nn=document.createElement('span');nn.className='n';nn.textContent=c.label?'':c.n;nn.style.opacity=1;nn.style.padding=0;nn.style.display='block';
  var tt=document.createElement('span');tt.textContent=c.title+(c.soon?' (soon)':'');tt.style.opacity=1;tt.style.padding=0;tt.style.display='block';
  a.appendChild(nn);a.appendChild(tt);li.appendChild(a);$('toclist').appendChild(li)});
 if(p){$('prev').href=$('prev2').href='?c='+p.n}else{$('prev').hidden=true;$('prev2').hidden=true}

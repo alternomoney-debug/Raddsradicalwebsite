@@ -327,11 +327,11 @@ var TLSI = {
     { q: "Do I need to have read Project Hail Mary?", a: "No. It's inspired by it and it stands on its own. If you've read it, you'll notice the family resemblance." },
     { q: "Is it fan fiction?", a: "No. It's inspired by Project Hail Mary, but the setting, the characters, and the story are its own." },
     { q: "Is this made with AI?", a: "No. The writing, the art, and the voices are all made by people." },
-    { q: "How long is it?", a: "27 chapters, ending included. Expect a few days of casual reading, or several hours of audio." },
+    { q: "How long is it?", a: "27 chapters and an epilogue. Expect a few days of casual reading, or several hours of audio." },
     { q: "Is it free?", a: "Yes. It's free to read, and there's no physical copy." },
     { q: "Can I make fan art?", a: "Yes, please. Send it my way on Discord or Bluesky." },
-    { q: "Is it finished?", a: "The story is all written, ending included, and all 27 chapters are up. We are still editing, so a few lines may change." },
-    { q: "Where can I read or listen?", a: "Right here. All 27 chapters are up on this page. The audio version is coming one chapter at a time." },
+    { q: "Is it finished?", a: "The story is all written, ending included, and all 27 chapters and the epilogue are up. We are still editing, so a few lines may change." },
+    { q: "Where can I read or listen?", a: "Right here. All 27 chapters and the epilogue are up on this page. The audio version is coming one chapter at a time." },
     { q: "How do I hear about new audio and updates?", a: "Join the Discord or follow on Bluesky." },
     { q: "Is Wask-ki Earth?", a: "Yes, a very long time from now." },
     { q: "Who writes it?", a: "Rad and Reza (budiworo)." },
@@ -436,10 +436,10 @@ var TLSI = {
     if (ready.length){
       var go = ready.some(function(c){ return saved && c.n === saved.c; }) ? saved.c : ready[0].n;
       var cta = el('div', 'row'); cta.appendChild(el('div', 't', saved && go === saved.c ? 'Welcome back' : 'Start here'));
-      var cd = el('div', 'd'); var ca = el('a', '', saved && go === saved.c ? 'Continue reading: Chapter ' + go : 'Start reading: Chapter ' + ready[0].n); ca.href = 'read/?c=' + go; ca.style.fontWeight = '700'; cd.appendChild(ca); cta.appendChild(cd); box.appendChild(cta);
+      var cd = el('div', 'd'); var ca = el('a', '', saved && go === saved.c ? 'Continue reading: ' + (function(){ var x = list.filter(function(c){ return c.n === go; })[0]; return x && x.label ? x.label : 'Chapter ' + go; })() : 'Start reading: Chapter ' + ready[0].n); ca.href = 'read/?c=' + go; ca.style.fontWeight = '700'; cd.appendChild(ca); cta.appendChild(cd); box.appendChild(cta);
     }
     list.forEach(function(c, i){
-      var r = el('div', 'row'); r.appendChild(el('div', 't', 'Chapter ' + (c.n || i + 1)));
+      var r = el('div', 'row'); r.appendChild(el('div', 't', (c.label || ('Chapter ' + (c.n || i + 1)))));
       var desc = el('div', 'd');
       if (c.soon){ desc.appendChild(el('b', '', c.title || 'Coming soon')); desc.appendChild(document.createTextNode(' (coming soon)')); }
       else { var a = el('a', '', c.title || 'Read'); a.href = c.href || 'read/?c=' + c.n; if (c.href){ a.target = '_blank'; a.rel = 'noopener'; } desc.appendChild(a); }
