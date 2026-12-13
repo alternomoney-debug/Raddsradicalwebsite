@@ -573,6 +573,14 @@
   <section id="find-me">
     <div class="wrap">
       <h2>Come say hi</h2>
+      <a class="link-row" href="https://wiki.raddwastaken.art/" target="_blank" rel="noopener">
+        <span><span class="label">Wiki</span><span class="who">My wiki</span></span>
+        <span class="handle">wiki.raddwastaken.art</span>
+      </a>
+      <a class="link-row" href="https://nexus.raddwastaken.art/" target="_blank" rel="noopener">
+        <span><span class="label">Nexus Chat</span><span class="who">My own chat app</span></span>
+        <span class="handle">nexus.raddwastaken.art</span>
+      </a>
       <a class="link-row" href="https://discord.gg/j6ZrNMdA63" target="_blank" rel="noopener">
         <span><span class="label">Discord</span><span class="who">Join the server</span></span>
         <span class="handle">discord.gg/j6ZrNMdA63</span>
@@ -922,8 +930,9 @@ var WORK = [
   });
 
   // poke the logo 7 times
-  var mark = document.querySelector('.top .mark'), logoClicks = 0, logoLast = 0;
-  if (mark) mark.addEventListener('click', function(){
+  var mark = document.querySelector('header.sh .mark'), logoClicks = 0, logoLast = 0;
+  if (mark) mark.addEventListener('click', function(e){
+    e.preventDefault();   // already on the main page, so don't reload it (that would reset the count)
     var now = Date.now();
     logoClicks = (now - logoLast < 1500) ? logoClicks + 1 : 1; logoLast = now;
     if (logoClicks >= 7){ logoClicks = 0; found('logo'); unlock(); }
