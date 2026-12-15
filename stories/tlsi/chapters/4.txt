@@ -7,7 +7,7 @@ Average fall time: about forty-seven hundredths of a second. On Wask-ki, from si
 
 One point seven! That's not "a little heavy." If I weigh, say, sixty kilos at home, I weigh a hundred and two in here. That's like carrying a second, smaller me around on my back all day. No wonder I fell out of bed.
 
-My back has been telling me this for a week. It's nice to have numbers to back it up. (My back is not comforted by the numbers.)
+My back has been telling me this for a week. It's nice to have numbers to back it up. [My back is not comforted by the numbers.]
 
 ARACCSIM handles the braking burn on its own. It doesn't ask. The thrum through the floor changes pitch, and the star on the screen stops getting bigger and starts holding still. That's all the warning we get. The ship decides things are happening, and then they happen.
 

@@ -107,7 +107,7 @@ Huh.
 
 Okay. Why would stars go red?
 
-Light goes red when the thing making it is moving away from you. The waves get stretched on the trip. So either every star behind us decided to leave at the same time (unlikely, and also a little rude), or we're the ones leaving.
+Light goes red when the thing making it is moving away from you. The waves get stretched on the trip. So either every star behind us decided to leave at the same time [unlikely, and also a little rude], or we're the ones leaving.
 
 We're the ones leaving. Obviously. This window faces the engine end. Backward. We're looking at where we came from, and we're leaving it at a big chunk of the speed of light. Light from back there has to chase us down to get in the window. It arrives tired. Stretched. Redder than it left.
 
@@ -155,7 +155,7 @@ I want to be clear about what that means. The medbay arms heat a tube, or a pouc
 
 "Green one, man. Try it."
 
-"It's called Garden Medley. There's no garden in it. I've read the label." (I have. Twice. Third ingredient is "vegetable concept.")
+"It's called Garden Medley. There's no garden in it. I've read the label." [I have. Twice. Third ingredient is "vegetable concept."]
 
 "Try the green one."
 
@@ -263,7 +263,7 @@ The shift change comes four days later. Maslin bursts into Lab B like he's been 
 
 "its a little funny," Maslin says, and looks at me for backup.
 
-I give it the seriousness it deserves. Is it funny? Objectively? It's a man joking about exploding, on a ship that's tried to kill all of us at least three times. (Four, if you count the Garden Medley before Petryn got to it.)
+I give it the seriousness it deserves. Is it funny? Objectively? It's a man joking about exploding, on a ship that's tried to kill all of us at least three times. [Four, if you count the Garden Medley before Petryn got to it.]
 
 "It's a little funny," I say. "I'd like to see the tabs."
 

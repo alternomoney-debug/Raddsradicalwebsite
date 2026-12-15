@@ -136,7 +136,7 @@ Okay. Science time. What's it all for?
 
 The knee braces, because they're the weird ones. They have flat contact pads on the inside, right over the big muscle on the front of my thigh. Ooh. Electrical muscle stimulation! Your muscles only move when a nerve tells them to, and the nerve does that with a tiny electrical signal. So if you stick two pads on the skin and run a few milliamps between them, the muscle can't tell the difference. It just squeezes. Do that a few times a day and your legs think you're still using them.
 
-And you want that, because lying in bed is terrible for you. In zero G an astronaut loses one or two percent of their bone mass a month (I don't know how I know that). I'm not in zero G. I'm in a bed, and the bed's holding me down just fine. But bed rest isn't much better. Muscle goes fastest, something like one percent of your strength a day for the first couple of weeks. Basically: zap the legs, keep the legs. That's why mine feel fine! Weeks in a bed should have turned them into-
+And you want that, because lying in bed is terrible for you. In zero G an astronaut loses one or two percent of their bone mass a month [I don't know how I know that]. I'm not in zero G. I'm in a bed, and the bed's holding me down just fine. But bed rest isn't much better. Muscle goes fastest, something like one percent of your strength a day for the first couple of weeks. Basically: zap the legs, keep the legs. That's why mine feel fine! Weeks in a bed should have turned them into-
 
 Wait. Weeks?
 
@@ -252,7 +252,7 @@ I'm in space. This is a spaceship. I'm on a spaceship, in a plastic suit and toe
 
 I should be panicking. I'm not, and I'm not sure why. Maybe it's too big to land. Like hearing a number with so many zeroes it stops meaning anything.
 
-But wait. Twenty-four stars is too few. With no atmosphere in the way, I should be seeing thousands. A dark-adapted eye can pick out a few thousand stars even from the ground. So either my eyes are terrible (possible! I do wear glasses), or there's too much light in here.
+But wait. Twenty-four stars is too few. With no atmosphere in the way, I should be seeing thousands. A dark-adapted eye can pick out a few thousand stars even from the ground. So either my eyes are terrible [possible! I do wear glasses], or there's too much light in here.
 
 Let's test it. My pupils are set for a bright room. Full dark adaptation takes twenty or thirty minutes, and I'm not standing here that long, but even a couple of minutes should help. I cup my paws around my face, press them against the glass, and count to sixty. Then again.
 
@@ -421,7 +421,7 @@ It doesn't ring a bell. It doesn't not ring a bell, either. It's like hearing a 
 
 It fits. Mostly. Like a coat somebody else has been wearing for a while.
 
-I squeeze the tube. Something like gravy and mashed potatoes hits my tongue, and the whole thing's gone in about four seconds. Best thing I've ever eaten. (Sample size: one.)
+I squeeze the tube. Something like gravy and mashed potatoes hits my tongue, and the whole thing's gone in about four seconds. Best thing I've ever eaten. [Sample size: one.]
 
 Oh, and that explains the nose tube! They kept my stomach working the whole time I was under, so it'd be ready for this. If your gut goes too long without food, it kind of forgets how to do its job, and the first real meal comes right back up. That's good planning. I don't know who did the planning, but they're good at it.
 
@@ -647,7 +647,7 @@ I know how to use this.
 
 Sunspots ride along on the surface as the star turns. So if I time how long one takes to move across, I get the star's rotation period. And every star spins at its own rate, so that's basically a fingerprint. Kind of. A fingerprint that takes a month to read.
 
-I pick a spot. A big one near the middle, with a smaller one trailing behind it like a duckling. I drag the timeline back until the spot is right at the left edge, just coming into view. There's a marker in a tray by the console. No paper anywhere. So I write the timestamp on the sleeve of my suit. Plastic takes marker. (Fur doesn't. I check.)
+I pick a spot. A big one near the middle, with a smaller one trailing behind it like a duckling. I drag the timeline back until the spot is right at the left edge, just coming into view. There's a marker in a tray by the console. No paper anywhere. So I write the timestamp on the sleeve of my suit. Plastic takes marker. [Fur doesn't. I check.]
 
 Then I drag forward and follow the spot across the disc until it reaches the middle. I write that time down too.
 
@@ -707,7 +707,7 @@ I stand there and stare at the monitor.
 
 There are so many faint red lines. And off to the side, a large bright one.
 
-I nudge the camera over using a mix of arrow keys and a stick. (Thank you, engineers.)
+I nudge the camera over using a mix of arrow keys and a stick. [Thank you, engineers.]
 
 ...
 

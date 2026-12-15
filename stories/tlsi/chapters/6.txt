@@ -182,7 +182,7 @@ I initial forty-one tabs. I count. My initials start out neat and end up looking
 
 "Welcome to the Initiative," the woman says, and takes the stack back, and I'll never see that stack again in my life.
 
-(Note to self, from the future: read section seven.)
+[Note to self, from the future: read section seven.]
 
 ---
 
@@ -570,7 +570,7 @@ Wyaine looks at the five bags of candy on the belt next to his granite block.
 
 He pays for all of it. He won't let me. "Company card," he says. "Company's savin' the world. Company can buy you some worms."
 
-We eat two bags in the car on the way back. (Thirty-one worms each, roughly. I count the first bag. I give up on the second, because Wyaine eats them in pairs and it skews the data.) Sour worms, in the dark, on an empty highway, with a hundred kilos of granite in the trunk and the radio playing something old. He doesn't talk much. Neither do I. It's the most normal hour I've had in a week.
+We eat two bags in the car on the way back. [Thirty-one worms each, roughly. I count the first bag. I give up on the second, because Wyaine eats them in pairs and it skews the data.] Sour worms, in the dark, on an empty highway, with a hundred kilos of granite in the trunk and the radio playing something old. He doesn't talk much. Neither do I. It's the most normal hour I've had in a week.
 
 At one point he looks over at me, chewing.
 
@@ -584,7 +584,7 @@ At one point he looks over at me, chewing.
 
 Wyaine turns out to be, against everything I expected walking in, really good at this.
 
-Not at the science, exactly. He doesn't know the words. He keeps calling the calipers "the pinchy thing," no matter how many times I correct him. (Four times. I correct him four times. I'm aware this is a me problem.) Once he calls the whole containment wing "the scary room," and Bejors hears it and adopts it immediately and forever.
+Not at the science, exactly. He doesn't know the words. He keeps calling the calipers "the pinchy thing," no matter how many times I correct him. [Four times. I correct him four times. I'm aware this is a me problem.] Once he calls the whole containment wing "the scary room," and Bejors hears it and adopts it immediately and forever.
 
 But he's got a mechanic's patience for tolerances. A sense for where a manufactured thing might disagree with its own spec sheet. Bejors and I don't have that, because neither of us has spent years lying under cars finding the half-millimeter gaps that turn into real problems at highway speed.
 
