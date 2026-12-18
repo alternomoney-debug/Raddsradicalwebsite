@@ -74,7 +74,7 @@ HISS. THUNK.
 
 ---
 
-I wake up again. Slower this time, and it comes back in pieces. Light first, red through my eyelids. Then sound: a fan, somewhere. Then my own breathing, which is apparently handling itself without any input from me. Good for it.
+I wake up again. Slower this time, and it comes back in pieces. Light first, red through my eyelids. Then sound: a fan, somewhere. Then my own breathing. At least that's working.
 
 I open my eyes. Both of them, first try! Progress.
 
@@ -174,7 +174,7 @@ I don't remember who told me. But I bet they'd be proud of the fudge.
 
 "That would've been really helpful about five seconds ago."
 
-The arms hover over me, but they don't help. I'm not hurt, I'm just on the floor, and apparently the floor isn't their department.
+The arms hover over me, but they don't help. I'm not hurt, I'm just on the floor, and apparently getting me off it isn't something they do.
 
 "What is your name?" the computer asks.
 
@@ -354,7 +354,7 @@ There's an empty paper cup on the ledge by the berth. I throw it at the arm. It 
 
 There's a roll of medical tape. I throw that too. It hits a joint and rolls under the bed.
 
-I'm out of things to throw, so I pull off a sock. This takes a while. Every toe has to be negotiated with individually. Then I throw it at the arm as hard as I can.
+I'm out of things to throw, so I pull off a sock. This takes a while. Every toe gets stuck on its own. Then I throw it at the arm as hard as I can.
 
 It catches on the wrist joint and hangs there.
 
@@ -376,7 +376,7 @@ And one more thing, which has been bugging me since I threw the cup.
 
 It fell wrong. Too fast! I threw it up and sideways, and it came down quicker than my arm expected, like something yanked it. Same with the tape. Same with me, when I fell out of bed. I hit that floor a lot harder than a fall from a bed should feel.
 
-Things are heavier here. I can't tell how much. But my body has a lifetime of opinions about how fast stuff falls, and this floor disagrees with every one of them.
+Things are heavier here. I can't tell how much. But I've watched things fall my whole life, and this is wrong.
 
 I could test it! Drop something, time the fall, do the math. The distance it falls is half the acceleration times the time squared, so if I know how far it went and how long it took, I can solve for the gravity. Easy! Except I don't have a stopwatch. I could count "one-one-thousand," but that's only good to about half a second, and a cup falls off a ledge in less than that. So that's useless. I need a clock.
 
@@ -479,57 +479,9 @@ And then I'm not in the lab anymore.
 
 ---
 
-The desk is mine. I know because of the coffee cup in the corner and the stack of papers I've been meaning to sort for three weeks. The screen in front of me is halfway through a document I've been writing for longer than I want to admit.
+I'm folding a shirt. I don't know where I am. A bedroom, I think, but only the middle of it made it. A bed, a bag on the bed, a TV in the corner with the sound down low. Fog everywhere else.
 
-The phone is on speaker.
-
-"So the arc itself," I say, typing. "It's, uh, not moving toward the system or away from it?"
-
-"Neither. Sort of." Her voice is clear and unhurried. She's had this exact conversation with three other people today and she's having it a fourth time as a courtesy. "It is fixed relative to Nakuet. That is what makes it interesting. Everything else in the system moves. This does not."
-
-"And the Phengoclept is what's causing it."
-
-"The Phengoclept is the arc. Or rather, the arc is what the Phengoclept leaves behind when it migrates. Think of the Day-Star rockets. You always see an arc from them."
-
-I type that down. A behaviour. I underline it.
-
-"That's not detailed enough for a study guide."
-
-"It's not detailed enough for me either," she says. "That's why I'm giving you twenty minutes instead of five."
-
-I lean back. Outside my window it's early morning, still grey, heavy snow, same apartments as always. Same city that's been slowly freezing for as long as I've lived in it.
-
-"Y'shari-line," I say. "That's what they're calling it."
-
-A pause on her end. "I've heard. I don't love it."
-
-"It's accurate."
-
-"It's my name on something I don't fully understand yet." Flat. Not fishing for sympathy. Just a fact she'd rather not have to state. "I'm going to be the thing people think of when they think of the space dots, for the rest of my career. Whether I've earned it or not."
-
-I don't push. Y'shari answers questions on her own schedule or not at all.
-
-"Okay. So, I'm writing a study guide, not an article about your name. Baseline. Somebody picks up this book and knows nothing. What do I tell them?"
-
-She thinks. I can hear her thinking. It's the kind of silence that means she's working it through, not stalling.
-
-"Tell them Nakuet is losing something it shouldn't be able to lose. Tell them we found the thing taking it. Tell them we don't know why it's taking it, or where it's going, or whether it knows we're here."
-
-I type all of that.
-
-"Well, we already know that," I say.
-
-"You know the part I've told you. I know considerably more than that, and most of it isn't for a study guide."
-
-That stings a little, and I decide not to think about why. It's not the first time she's drawn a line between what I'm allowed to have and what she actually knows. I've never once asked why she keeps taking these calls, if there's this much I'm not cleared for.
-
-"Not very good for a book," I say instead.
-
-"It's the book you're qualified to write." Not unkind. Just precise. "I have a meeting in a few minutes. I'll catch you around, E-"
-
-The line goes dead.
-
-I'm folding a shirt I don't remember owning into a bag I don't remember packing. The TV's going in the corner with the sound turned low, more for the noise than anything else.
+I don't remember owning this shirt. I definitely don't remember packing this bag. My paws do, though. They fold it in thirds, sleeves first. I'm not doing that. They just know how.
 
 "And for anyone just joining us," the anchor says, her voice a little too bright for whatever's on the paper in front of her, "scientists are calling it simply the Y'shari-line, named for the researcher who first identified it two years ago. In plain terms, it's a faint band of light stretching out from Nakuet, and like every other line of its kind that's ever been observed, it's been getting brighter and brighter while the star it's attached to gets dimmer."
 
@@ -539,17 +491,19 @@ I keep folding.
 
 I stop folding.
 
-Not because of anything she said. Because of the name in the corner of the screen. Small, in the guest-expert graphic, under a live feed from a Kanadian research office.
+Not because of anything she said. Because of the corner of the screen. There's a little box with a live feed from a Kanadian research office, and a name under it, and for once the name isn't blurry.
 
 Y'shari.
 
-Same voice I was just on the phone with. Except now she's talking to the whole world. Calm. Composed. Doing the thing where she sounds certain, even when I happen to know she isn't.
+I know that voice. I know it really well, and I don't know from where. She's talking to the whole world, and she sounds certain. I happen to know she isn't. (How do I know that? Memory me knows it, so I know it.)
+
+Her face, though. Her face is a smudge. The name's sharp, the office behind her is sharp, and her face looks like somebody rubbed a thumb across the screen.
 
 "What we've mapped so far is a pattern," she's saying, and she relaxes a little once she's talking about the work instead of performing for a camera. "Every star we've observed with a line like this shows the same behavior. The line appears, the star dims a little, and then the line gets brighter and the star dims a little more. Every one of them. We haven't found a single one that stopped."
 
 "And where is that," the anchor asks.
 
-"In our own system, the line runs from Nakuet toward the second planet out, Aluk'. Hot, thick atmosphere, exactly where something might go to breed." She chooses the next part carefully. "Something is feeding on Nakuet's output, converting it, storing it, and eventually carrying it off to reproduce. What we're hoping this probe tells us, for the first time, is what that something actually looks like up close."
+"In our own system, the line runs from Nakuet toward the second planet out, Aluk'. Hot, thick atmosphere, exactly where something might go to breed." She picks the next part carefully. "Something is feeding on Nakuet's output, converting it, storing it, and eventually carrying it off to reproduce. What we're hoping this probe tells us, for the first time, is what that something actually looks like up close."
 
 "And the concern," the anchor says, "for people watching at home."
 
@@ -559,21 +513,99 @@ She doesn't finish.
 
 Somewhere off camera, not quite softly enough, a voice says a short, sharp "oh, come on," and a second voice, younger and a lot less composed, blurts out a question about a number on a screen nobody at home can see.
 
-It isn't a dramatic stop. It's not built for TV. Her eyes slide over to a monitor I can't see, to whatever's coming through that microscope, and in about half a second the composure drops right off her face. What's left, I don't have a word for. I'll spend years looking for one.
+Her smudge of a face turns toward a monitor I can't see. Even through the blur, I can tell something drops right off it. Whatever's left, I don't have a word for. I'll spend years looking for one.
 
 "I'm sorry," she says, already half turned away. "I have somewhere else I need to be."
 
 The feed cuts back to the anchor, who looks faintly confused and is already moving on.
 
-I stand there holding a shirt. I stay uneasy for a lot longer than the segment lasted.
+I stand there holding a shirt. I want to go after her. I want to call her back, right now, and ask what was on that screen.
 
-I go back to packing.
+Memory me goes back to packing.
+
+So I do too.
+
+The fog comes in off the walls and takes the bedroom.
+
+I blink and I'm at a desk. This is my apartment. I know because of the plaque in the corner with my name and position(?) on it, and the stack of resignation papers I've been meaning to sort and file.
+
+My name on the plaque is a blur, like there's dirt on my glasses. Under it, the position just says "Scien-..." and dies right there.
+
+(Weirdly blurred. Memory. I'm in a memory.)
+
+I try to look away from the plaque. My head stays put. My eyes go back to the screen, because that's where they were that day, makes sense.
+
+But I can still look around. Sort of. I can't describe it...
+
+The corners of the room are gone. Like, actually gone. There's fog in them, black and harsh, sitting against the walls. I know there's a bookshelf over there. I think there's a bookshelf over there. The fog has done SOMETHING with the alleged bookshelf.
+
+It's like a house you haven't been back to in years. You remember the kitchen. The hallway past it, not so much.
+
+"So the arc itself," I say, typing. I didn't decide to say that. My mouth just does it. "It's, uh, not moving toward the system or away from it?"
+
+"Neither. Sort of." Her voice. It's the voice from the TV! Same one. "It is fixed relative to Nakuet. That is what makes it interesting. Everything else in the system moves. This does not."
+
+"And the Phengoclept is what's causing it."
+
+"The Phengoclept is the arc. Or rather, the arc is what the Phengoclept leaves behind when it migrates. Think of the Day-Star rockets. You always see an arc from them."
+
+My paws type that down. A behaviour. I underline it.
+
+Ooh, that's actually a good comparison. A rocket's exhaust trail, except the rocket's alive, and it's eating a star. (Memory me didn't think that. Current me did. I'm allowed to have thoughts back here, apparently. I'm just not allowed to say them.)
+
+"That's not detailed enough for a study guide."
+
+Study guide! I'm writing a study guide. That's what the document is. I try to read the title on the screen. Blur. Every word on it is a smudge except STUDY GUIDE, which I just found out anyway, so that's useless.
+
+"It's not detailed enough for me either," she says. "That's why I'm giving you twenty minutes instead of five."
+
+I lean back. My chair does, anyway. There's a window. Outside it's early and grey and snowing hard, and the apartments across the street are the same apartments as always. I can only see the bottom two floors. The fog's got the rest. I still know they're the same as always.
+
+Same city that's been slowly freezing for as long as I've lived in it. I know that one all the way down.
+
+"Y'shari-line," I say. "That's what they're calling it."
+
+Y'shari. Same name as the TV. It's her.
+
+A pause on her end. "I've heard. I don't love it."
+
+"It's accurate."
+
+"It's my name on something I don't fully understand yet. I'm going to be the thing people think of when they think of the space dots, for the rest of my career. Whether I've earned it or not."
+
+I don't say anything back. I think I wanted to, a little. I can feel the wanting, like a word on the tip of your tongue. But memory me just keeps typing, so I guess I didn't.
+
+"Okay. So, I'm writing a study guide, not an article about your name. Baseline. Somebody picks up this book and knows nothing. What do I tell them?"
+
+Long silence on her end. Long enough that I want to check whether the call dropped. Memory me doesn't check. Memory me just waits. He's better at waiting for her than I am.
+
+"Tell them Nakuet is losing something it shouldn't be able to lose. Tell them we found the thing taking it. Tell them we don't know why it's taking it, or where it's going, or whether it knows we're here."
+
+I type all of that.
+
+"Well, we already know that," I say.
+
+(Wow. Great follow-up. Really nailed it.)
+
+"You know the part I've told you. I know considerably more than that, and most of it isn't for a study guide."
+
+That stings. It stung then, too. So now I get to feel it sting twice, which is a new experience, and I don't recommend it.
+
+"Not very good for a book," I say.
+
+"It's the book you're qualified to write. I have a meeting in a few minutes. Here, I'll catch you round, okay-"
+
+(WAIT, NO, Y'SHARI, DON'T HANG UP)
+
+I remember the phone hangs up, and the last thing I hear before I snap back is "Eth-"
+
+Eth... Ethyl? Eshan? Ethyn? Ethul? Ew, no, not that... Ethyn. Ethyn. Ethyn. Ethyn.
+
+Ethyn Vasek.
 
 ---
 
 I'm back in the lab, blinking at a whiteboard.
-
-"E," I say. She was about to say it. She always did that when she was in a hurry. First letter only, like the rest of my name was paperwork she'd get to later. "E. Eli? Ezra? Ethan? No. Close, though. Ethyn."
 
 It clicks into place so hard I almost hear it.
 
@@ -587,7 +619,7 @@ I say it one more time, to the whiteboard, since the whiteboard is the only thin
 
 ---
 
-The ladder keeps going up past the lab, to another hatch. My paws are on the rungs before the rest of me has voted.
+The ladder keeps going up past the lab, to another hatch. My paws are on the rungs before I've really decided.
 
 There's a panel beside the hatch.
 
@@ -611,7 +643,7 @@ Oh. Oh no.
 
 "Cockpit access requires two confirmed crew."
 
-I rest my forehead on the hatch. It's cool, and it doesn't care about me at all. Fair enough. I wouldn't either.
+I rest my forehead on the hatch. It's cool. That's nice, at least.
 
 I climb back down.
 
@@ -729,7 +761,7 @@ I don't know how long I stand there.
 
 Long enough for the marker on my sleeve to dry. Long enough to read the numbers so many times they stop being numbers and turn back into ink.
 
-At some point standing isn't enough, and I lie down. On the grate. It's the floor right now, and the floor and I have an understanding. The metal is cool through the suit and presses a neat little grid of squares into my back.
+At some point standing isn't enough, and I lie down. On the grate. It's the floor right now. The metal is cool through the suit and presses a neat little grid of squares into my back.
 
 Above me the shaft goes up and up. Another grate, far overhead. Past it, shelving, straps, latches. The underside of everything, all built by people who expected to be here. Through the squares of the upper grate I can see a light on the far wall, blinking green. On. Off. On. Off. It doesn't know anything is wrong. Nothing on this ship seems to know anything is wrong except me.
 
